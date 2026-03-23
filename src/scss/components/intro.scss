@@ -1,0 +1,59 @@
+.intro {
+  padding-top: 10px;
+&Slider {
+  .navArrowW {
+    position: absolute;
+    bottom: 85px;
+    right: 120px;
+  }
+}
+  &Slide {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 650px;
+    border-radius: 16px;
+    padding-top: 85px;
+    padding-bottom: 85px;
+    padding-left: 120px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    row-gap: 30px;
+
+    &Title {
+      font-size: 48px;
+      line-height: 100%;
+      color: #fff;
+      max-width: 475px;
+    }
+
+    &Descr {
+      font-weight: 300;
+      font-size: 15px;
+      color: #fff;
+      max-width: 356px;
+    }
+
+    &T {
+      column-gap: 50px;
+      display: flex;
+      align-items: center;
+    }
+
+    &>* {
+      position: relative;
+    }
+
+    &::before {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      left: 0;
+      top: 0;
+      background-color: rgba($color: #000000, $alpha: .4);
+    }
+  }
+}

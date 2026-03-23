@@ -1,8 +1,8 @@
 // стили для свайпера
 @import "../../node_modules/swiper/swiper-bundle.min";
 
-// bootstrap v5.3.2
-@import "./bootstrap.min";
+// fancybox
+@import './fancybox';
 
 // Базовые подключения
 @import 'vars';
@@ -17,6 +17,7 @@
 @import "./components/modal";
 @import "./components/tabs";
 @import "./components/header";
+@import "./components/intro";
 
 
 

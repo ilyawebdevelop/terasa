@@ -1,4 +1,114 @@
 // Header
 .header {
-  
+  &T {
+    &W {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #E9E9E9;
+    }
+
+    &Contacts {
+      display: flex;
+      column-gap: 50px;
+      align-items: center;
+    }
+  }
+  &B {
+    padding-top: 16px;
+    padding-bottom: 16px;
+    &W {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    &L {
+      display: flex;
+      align-items: center;
+      column-gap: 34px;
+    }
+    &R {
+      display: flex;
+      column-gap: 8px;
+    }
+  }
+}
+
+.headerCitiesMenu {
+  width: 300px;
+  border-radius: 10px;
+
+  ul {
+    li {
+      &:not(:last-child) {
+        margin-bottom: 10px;
+      }
+
+      a {
+        display: flex;
+        align-items: center;
+        column-gap: 8px;
+        color: var(--main-color);
+
+        &:hover {
+          color: #D1BA94;
+        }
+
+        img {
+          width: 24px;
+          height: max-content;
+          flex-shrink: 0;
+        }
+      }
+    }
+  }
+}
+
+.headerBNav {
+  ul {
+    display: flex;
+    column-gap: 35px;
+
+    li {
+      &.has-submenu {
+        &>a {
+          background-image: url('@img/icons/drop.svg');
+          background-size: 16px;
+          background-position: right center;
+          background-repeat: no-repeat;
+          padding-right: 26px;
+          transition: background .2s linear, color .2s linear;
+          &:hover {
+            background-image: url('@img/icons/drop-brown.svg');
+          }
+        }
+      }
+      a {
+        &:hover {
+          color: #D1BA94;
+        }
+
+        &.uk-button {
+          height: fit-content;
+          padding-left: 0;   
+          line-height: normal;
+          font-size: 15px;
+          text-transform: unset;
+          vertical-align: baseline;
+        }
+      }
+    }
+  }
+
+  .sub-menu {
+    display: flex;
+    flex-direction: column;
+    li {
+      &:not(:last-child){
+        margin-bottom: 10px;
+      }
+    }
+  }
 }

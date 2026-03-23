@@ -4,25 +4,110 @@
   align-items: center;
   justify-content: center;
   width: fit-content;
-  transition: background-color .2s linear, color .2s linear;
+  transition: background-color .2s linear, color .2s linear, box-shadow .2s linear;
   column-gap: 10px;
-  height: 55px;
-  padding-left: 24px;
-  padding-right: 24px;
+  height: 48px;
+  padding-left: 16px;
+  padding-right: 16px;
   cursor: pointer;
 
   &--lg {
     height: 65px;
-    @media(max-width: 991px){
+
+    @media(max-width: 991px) {
       height: 50px;
     }
   }
+
   &--white {
     background-color: #fff;
+    &:hover {
+      color: #000;
+      box-shadow: 0 4px 45px 0 rgba(0, 0, 0, 0.15);
+    }
   }
+
   svg {
     width: 16px;
     height: 16px;
     stroke: #000;
   }
+
+  &--transparent-brown {
+    border: 1px solid #D1BA94;
+
+    &:hover {
+      color: #D1BA94;
+    }
+  }
+
+  &--brown {
+    background-color: #D1BA94;
+    color: #fff;
+    &:hover {
+      background-color: #d1ba94c7;
+    }
+  }
+
+  &--brown-light {
+    background-color: #FAF6EE;
+
+    &:hover {
+      background-color: #d1ba9486;
+    }
+  }
+
+  &.rounded-10 {
+    border-radius: 10px;
+  }
+
+  &.h-44 {
+    height: 44px;
+  }
+  // &:hover {
+  //   color: unset;
+  // }
+}
+
+.headerCatalogBtn {
+  column-gap: 23px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.round-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  transition: border-color .2s linear, color .2s linear;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  img {
+    width: 24px;
+  }
+  &--transparent-brown {
+    border: 1px solid #E9E9E9;
+    &:hover {
+      border-color: #D1BA94;
+    }
+  }
+   .count {
+    background-color: #D1BA94;
+    font-size: 10px;
+    font-weight: 500;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    top: 8px;
+    right: 7px;
+    position: absolute;
+    color: #fff;
+  } 
+}
+.headerCartBtn{
+  img {
+    width: 18px;
+  }
+ 
 }

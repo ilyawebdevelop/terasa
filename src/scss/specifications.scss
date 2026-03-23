@@ -20,13 +20,8 @@ body {
   color: var(--main-color);
   font-family: var(--font-family);
   font-weight: 400;
-  font-size: 16px;
-  line-height: 24px;
-
-  @media (max-width: 991px) {
-    font-size: 16px;
-    line-height: 24px;
-  }
+  font-size: 15px;
+  line-height: normal;
 }
 
 html {
@@ -280,16 +275,28 @@ h3,
 }
 
 .navArrow {
-  border-radius: 50%;
-  border: 1px solid var(--outline);
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 52px;
-  height: 52px;
+  width: 48px;
+  height: 48px;
+  position: relative;
+  z-index: 1;
 
   &.swiper-button-disabled {
     opacity: .4;
     pointer-events: none;
+  }
+  &W {
+    display: flex;
+    column-gap: 8px;
+  }
+}
+.fz-20 {
+  font-size: 20px;
+}
+a.color-black {
+  &:hover {
+    color: #D1BA94;
   }
 }
