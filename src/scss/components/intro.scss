@@ -6,6 +6,12 @@
     bottom: 85px;
     right: 120px;
   }
+  .swiper-pagination {
+    display: none;
+    @media(max-width: 991px){
+      display: flex;
+    }
+  }
 }
   &Slide {
     background-position: center;

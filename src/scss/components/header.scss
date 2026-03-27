@@ -67,6 +67,9 @@
 }
 
 .headerBNav {
+  .uk-dropdown {
+    border-radius: 10px;
+  }
   ul {
     display: flex;
     column-gap: 35px;

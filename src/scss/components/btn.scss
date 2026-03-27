@@ -54,6 +54,7 @@
 
     &:hover {
       background-color: #d1ba9486;
+      color: var(--main-color);
     }
   }
 
@@ -63,6 +64,10 @@
 
   &.h-44 {
     height: 44px;
+  }
+  &.px-20 {
+    padding-left: 20px;
+    padding-right: 20px;
   }
   // &:hover {
   //   color: unset;
@@ -85,6 +90,9 @@
   position: relative;
   img {
     width: 24px;
+  }
+  &--white {
+    background-color: #fff;
   }
   &--transparent-brown {
     border: 1px solid #E9E9E9;
@@ -110,4 +118,25 @@
     width: 18px;
   }
  
+}
+.stocksCardArrow {
+  transition: box-shadow .2s linear;
+  img {
+    width: 16px;
+  }
+}
+.text-link {
+  display: flex;
+  align-items: center;
+  column-gap: 12px;
+  &:hover {
+    color: #000;
+    img {
+      transform: translateX(-3px);
+    }
+  }
+  img {
+    width: 16px;
+    transition: transform .2s linear;
+  }
 }

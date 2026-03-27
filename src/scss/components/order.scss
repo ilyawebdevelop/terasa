@@ -1,0 +1,102 @@
+.order {
+  padding-bottom: 40px;
+  &T {
+    background-color: #FAFAFA;
+    position: relative;
+    z-index: 1;
+
+    &W {
+      display: flex;
+      column-gap: 50px;
+      justify-content: space-between;
+    }
+  }
+
+  .h2 {
+    font-size: 48px;
+    line-height: 118%;
+  }
+
+  .sectHead {
+    margin-bottom: 30px;
+    max-width: 560px;
+  }
+
+  &Descr {
+    font-weight: 300;
+    font-size: 18px;
+    color: #adadad;
+    max-width: 390px;
+  }
+
+  &Image {
+    width: 650px;
+    height: 400px;
+    object-fit: cover;
+    position: relative;
+    top: 75px;
+    border-radius: 16px;
+  }
+
+  &Content {
+    padding-top: 75px;
+    padding-bottom: 65px;
+  }
+
+  &B {
+    position: relative;
+    padding-top: 50px;
+
+    &Bg {
+      position: absolute;
+      right: 0;
+      left: 0;
+      margin: auto;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+  }
+
+  .socials {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    column-gap: 20px;
+    box-shadow: 0 4px 45px 0 rgba(0, 0, 0, 0.15);
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    width: fit-content;
+    margin-bottom: 65px;
+    span {
+      max-width: 150px;
+    }
+
+    ul {
+      display: flex;
+      column-gap: 15px;
+    }
+  }
+  &Form {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    column-gap: 20px;
+    position: relative;
+    z-index: 1;
+    .inputW {
+      grid-column: 6 span;
+    }
+    .agreement {
+      grid-column: 12 span;
+    }
+  }
+}
+.orderBImageBottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: auto;
+}

@@ -1,0 +1,122 @@
+.about {
+  background-color: #202020;
+
+  .h2 {
+    margin-bottom: 25px;
+    color: #fff;
+  }
+
+  &Descr {
+    font-weight: 300;
+    color: #adadad;
+    line-height: 160%;
+    padding-bottom: 50px;
+    border-bottom: 2px solid #2f2f2f;
+    margin-bottom: 50px;
+  }
+
+  &W {
+    column-gap: 90px;
+  }
+
+  &Content {
+    width: 530px;
+    flex-shrink: 0;
+  }
+
+  &Adv {
+    grid-column: 6 span;
+
+    &Grid {
+      padding-bottom: 50px;
+      margin-bottom: 50px;
+      border-bottom: 2px solid #2f2f2f;
+    }
+
+    &Title {
+      margin-bottom: 4px;
+      font-size: 36px;
+      color: #d1ba94;
+    }
+
+    &Text {
+      font-weight: 300;
+      color: #fff;
+    }
+
+    &Grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      column-gap: 50px;
+      row-gap: 50px;
+    }
+  }
+
+  .text-link {
+    color: #d1ba94;
+  }
+
+  &Slider {
+    width: 100%;
+
+    .swiper-slide {
+      &::before {
+        content: '';
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        left: 0;
+        top: 0;
+        background: linear-gradient(179deg,rgba(255, 255, 255, 0) 0%, rgba(0, 0, 0, 0.68) 100%);
+      }
+      img {
+        width: 100%;
+        height: 540px;
+        object-fit: cover;
+        border-radius: 16px;
+      }
+    }
+
+    &W {
+      position: relative;
+      width: calc(100% - 620px);
+    }
+  }
+
+  &W {
+    display: flex;
+    height: fit-content;
+  }
+
+  &ThumbSlider {
+
+    &W {
+      position: absolute;
+      bottom: 40px;
+      right: 25px;
+      left: 25px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      column-gap: 70px;
+      z-index: 1;
+    }
+
+    .swiper-slide {
+      border: 4px solid transparent;
+      cursor: pointer;
+      transition: border-color .2s linear;
+      &:hover {
+        border-color: #d1ba94;
+      }
+      &.swiper-slide-thumb-active {
+        border-color: #d1ba94;
+      }
+      img {
+        height: 80px;
+        object-fit: cover;
+        width: 100%;
+      }
+    }
+  }
+}

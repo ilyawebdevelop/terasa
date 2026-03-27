@@ -1,0 +1,76 @@
+.stocks {
+  &Col {
+    &:nth-child(2) {
+      min-height: 620px;
+      row-gap: 15px;
+      display: flex;
+      flex-direction: column;
+    }
+  }
+
+  &Card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 30px;
+    border-radius: 16px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+
+    &>* {
+      position: relative;
+    }
+
+    &:hover {
+      color: #000;
+
+      .stocksCardArrow {
+        box-shadow: 0 4px 45px 0 rgba(0, 0, 0, 0.15);
+      }
+    }
+
+    &Title {
+      font-size: 32px;
+      max-width: 360px;
+    }
+
+    &--lg {
+      padding: 80px;
+      min-height: 620px;
+      justify-content: flex-start;
+
+      .stocksCardTitle {
+        font-size: 36px;
+        max-width: 500px;
+      }
+    }
+
+    &Price {
+      font-weight: 100;
+      font-size: 28px;
+    }
+
+    &--linear-white {
+      &::before {
+        content: '';
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        left: 0;
+        top: 0;
+        background: linear-gradient(182deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0) 70%);
+
+      }
+    }
+    &Image {
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      &--sm {
+        bottom: 30px;
+        right: 30px;
+      }
+    }
+  }
+}
