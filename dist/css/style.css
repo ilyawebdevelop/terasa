@@ -2259,6 +2259,10 @@ section {
   transform: translateY(-50%);
 }
 
+.fw-light {
+  font-weight: 300;
+}
+
 .fw-medium {
   font-weight: 500;
 }
@@ -2486,6 +2490,10 @@ h3,
 
 .fz-20 {
   font-size: 20px;
+}
+
+.color-gray-75 {
+  color: rgba(173, 173, 173, 0.75);
 }
 
 a.color-black:hover {
@@ -3500,5 +3508,20 @@ a.color-black:hover {
   display: flex;
   flex-direction: column;
   row-gap: 25px;
+  justify-content: space-between;
+}
+
+.footer {
+  border-top: 1px solid #e9e9e9;
+  padding-top: 50px;
+  padding-bottom: 80px;
+}
+.footerLogo {
+  margin-bottom: 50px;
+}
+.footerT {
+  margin-bottom: 80px;
+  display: flex;
+  column-gap: 50px;
   justify-content: space-between;
 }

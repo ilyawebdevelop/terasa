@@ -111,7 +111,9 @@ section {
     transform: translateY(-50%);
   }
 }
-
+.fw-light {
+  font-weight: 300;
+}
 .fw-medium {
   font-weight: 500;
 }
@@ -357,7 +359,9 @@ h3,
 .fz-20 {
   font-size: 20px;
 }
-
+.color-gray-75 {
+  color: rgba($color: #adadad, $alpha: .75);
+}
 a.color-black {
   &:hover {
     color: #D1BA94;
