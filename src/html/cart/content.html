@@ -1,0 +1,134 @@
+<section class="sect sect--pt-50">
+  <div class="container">
+    <div class="cartW">
+      <div class="cartContent">
+        <div class="cartList">
+
+          <div class="cartItem">
+            <div class="cartItemL">
+              <a href="#" class="cartItemImg">
+                <img src="@img/admin/shop/image-1.jpg" alt="image">
+              </a>
+              <div class="cartItemContent">
+                <a href="#" class="cartItemTitle uk-flex mb-12">
+                  CM Decking VINTAGE Ebony
+                </a>
+                <div class="uk-flex gap-2 uk-flex-wrap mb-12">
+                  <div class="button h-31 cartItemParam pe-none">
+                    Графит
+                  </div>
+                  <div class="button h-31 cartItemParam pe-none">
+                    6 п.м.
+                  </div>
+                </div>
+                <div class="productCardPriceW border-t-none uk-padding-remove-top uk-margin-remove-bottom">
+                  <div class="productCardPriceTop">
+                    <div class="productCardPriceStrong">2 349 ₽/шт.</div>
+                  </div>
+                  <div class="productCardPriceOld">2 500 ₽/шт.</div>
+                </div>
+              </div>
+            </div>
+            <div class="cartItemR uk-flex gap-40 uk-flex-middle">
+              <div class="quantity uk-flex">
+                <button onclick="this.nextElementSibling.querySelector('input').stepDown();">-</button>
+                <div class="quantity-input">
+                  <input type="number" value="3" min="1">
+                  <span>м²</span>
+                </div>
+                <button onclick="this.previousElementSibling.querySelector('input').stepUp();">+</button>
+              </div>
+              <div class="cartItemPrice">
+                5 200 ₽
+              </div>
+              <a href="#" class="cartItemRemove">
+                <img src="@img/icons/remove.svg" alt="icon">
+              </a>
+
+            </div>
+          </div>
+
+          <div class="cartItem">
+            <div class="cartItemL">
+              <a href="#" class="cartItemImg">
+                <img src="@img/admin/shop/product-2.png" alt="image">
+              </a>
+              <div class="cartItemContent">
+                <a href="#" class="cartItemTitle uk-flex mb-12">
+                  Саморезы по дереву 60 мм
+                </a>
+                <div class="uk-flex gap-2 uk-flex-wrap mb-12">
+                  <div class="button h-31 cartItemParam pe-none">
+                    250 шт.
+                  </div>
+                </div>
+                <div class="productCardPriceW border-t-none uk-padding-remove-top uk-margin-remove-bottom">
+                  <div class="productCardPriceTop">
+                    <div class="productCardPriceStrong">620 ₽/упак.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="cartItemR uk-flex gap-40 uk-flex-middle">
+              <div class="quantity uk-flex">
+                <button onclick="this.nextElementSibling.querySelector('input').stepDown();">-</button>
+                <div class="quantity-input">
+                  <input type="number" value="1" min="1">
+                  <span>уп</span>
+                </div>
+                <button onclick="this.previousElementSibling.querySelector('input').stepUp();">+</button>
+              </div>
+              <div class="cartItemPrice">
+                620 ₽
+              </div>
+              <a href="#" class="cartItemRemove">
+                <img src="@img/icons/remove.svg" alt="icon">
+              </a>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+      @@include('../cart/cart-order.html',{})
+    </div>
+
+    <div class="cartAdv uk-margin-large-top">
+
+      <div class="cartAdvItem">
+        <img src="@img/admin/cart/adv-1.svg" alt="icon" class="cartAdvItemIcon">
+        <div class="cartAdvItemTitle">Монтаж</div>
+        <div class="cartAdvItemDescr">
+          Являясь всего лишь частью общей картины, тщательные исследования конкурентов в равной степени предоставлены
+          сами себе.
+        </div>
+        <a href="#" class="button button--gray-light productInstrBtn rounded-6 fw-light" download>
+          <svg>
+            <use xlink:href="img/icons/icons.svg#doc"></use>
+          </svg>
+          <span>Инструкции по монтажу</span>
+        </a>
+      </div>
+
+      <div class="cartAdvItem">
+        <img src="@img/admin/cart/adv-2.svg" alt="icon" class="cartAdvItemIcon">
+        <div class="cartAdvItemTitle">Доставка</div>
+        <div class="cartAdvItemDescr">
+          Не следует, однако, забывать, что начало повседневной работы по формированию позиции выявляет срочную
+          потребность поставленных обществом задач.
+        </div>
+      </div>
+
+      <div class="cartAdvItem">
+        <img src="@img/admin/cart/adv-3.svg" alt="icon" class="cartAdvItemIcon">
+        <div class="cartAdvItemTitle">Самовывоз</div>
+        <div class="cartAdvItemDescr">
+          Внезапно, ключевые особенности структуры проекта, инициированные исключительно синтетически, ассоциативно
+          распределены по отраслям.
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>

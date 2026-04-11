@@ -1,0 +1,63 @@
+.contacts {
+  &Content {
+    background-color: #fafafa;
+    padding: 42px 42px 65px;
+    border-radius: 16px;
+
+    @media(max-width: 1600px) {
+      width: 500px;
+      flex-shrink: 0;
+    }
+
+    @media(max-width: 1199px) {
+      width: 390px;
+    }
+
+    @media(max-width: 991px) {
+      width: 100%;
+      padding: 25px;
+    }
+
+    .h2 {
+      margin-bottom: 30px;
+      @media(max-width: 991px){
+        text-align: center;
+        margin-bottom: 25px;
+      }
+    }
+  }
+
+  .map {
+    height: 100%;
+    width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+  }
+}
+
+.projects-map {
+  @media(max-width: 991px) {
+    padding-top: 140px;
+  }
+}
+
+.mapW {
+  @media(max-width: 1600px) {
+    width: calc(100% - 500px);
+  }
+
+  @media(max-width: 1199px) {
+    width: calc(100% - 390px);
+  }
+
+  @media(max-width: 991px) {
+    display: none;
+  }
+}
+
+.uk-grid-1600-none {
+  @media(max-width: 1600px) {
+    display: flex;
+    margin-left: unset;
+  }
+}

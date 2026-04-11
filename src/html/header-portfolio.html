@@ -1,0 +1,80 @@
+<!-- Header -->
+<header class="header" id="header">
+  @@include('header/header-top.html',{})
+  <div class="headerB">
+    <div class="container">
+      <div class="headerBW">
+        <div class="headerBL">
+          <a href="#" class="headerLogo">
+            <img src="@img/admin/logo/logo.svg" alt="logo">
+          </a>
+          <button class="headerCatalogBtn button button--brown-light rounded-10">
+            Каталог
+            <img src="@img/icons/btn-line.svg" alt="icon">
+          </button>
+          <div class="headerCatalog--portfolio uk-dropdown-large" uk-dropdown="mode: click; pos: bottom-left;">
+
+            <div class="portfolioNavW">
+              <nav class="catalogNav">
+                <ul>
+                  <li>
+                    <a href="#">
+                      <img src="@img/admin/news/image-1.jpg" alt="image">
+                      Терраса без кровли
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#">
+                      <img src="@img/admin/news/image-2.jpg" alt="image">
+                      Терраса с кровлей
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#">
+                      <img src="@img/admin/news/image-3.jpg" alt="image">
+                      Ограждения
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#">
+                      <img src="@img/admin/news/image-1.jpg" alt="image">
+                      Входная группа
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#">
+                      <img src="@img/admin/news/image-2.jpg" alt="image">
+                      Эксплуатируемая кровля
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#">
+                      <img src="@img/admin/news/image-3.jpg" alt="image">
+                      Заборы
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#">
+                      <img src="@img/admin/news/image-1.jpg" alt="image">
+                      Площадки вокруг бассейнов, пирсы
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#">
+                      <img src="@img/admin/news/image-2.jpg" alt="image">
+                      Фасады
+                    </a>
+                  </li>
+                </ul>
+              </nav>
+            </div>
+
+
+          </div>
+        </div>
+        @@include('header/header-b-nav.html',{})
+        @@include('header/header-b-right.html',{})
+      </div>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,65 @@
+.team {
+
+  &Card {
+    min-height: 440px;
+    background-position: bottom;
+    background-repeat: no-repeat;
+    background-size: auto 413px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-bottom: 15px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 16px;
+    overflow: hidden;
+    background: linear-gradient(180deg, #eaeaed 0%, #cfcfd3 100%);
+
+    &Image {
+      height: 415px;
+      width: auto;
+      object-fit: contain;
+      margin-left: auto;
+      margin-right: auto;
+      position: absolute;
+      bottom: 0;
+
+    }
+
+    &::before {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 135px;
+      background: linear-gradient(180deg, rgba(234, 234, 236, 0) 0%, #eaeaec 100%);
+      bottom: 0;
+      left: 0;
+      z-index: 1;
+    }
+
+    &Title {
+      margin-bottom: 5px;
+      font-size: 24px;
+      position: relative;
+      z-index: 2;
+    }
+
+    &Work {
+      position: relative;
+      z-index: 2;
+      opacity: 0.75;
+      font-weight: 300;
+    }
+  }
+
+  .navArrowW {
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+
+    .swiper-scrollbar {
+      width: 100%;
+      height: 3px;
+    }
+  }
+}

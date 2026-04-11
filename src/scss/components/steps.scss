@@ -1,0 +1,73 @@
+.steps {
+  .swiper {
+    overflow: visible;
+
+    &.stepsSlider-col-4 {
+      .swiper-wrapper {
+        @media(min-width: 768px) {
+          grid-template-columns: repeat(12, 1fr);
+          row-gap: 24px;
+        }
+      }
+    }
+  }
+
+  .swiper-wrapper {
+    counter-reset: step-counter;
+
+    @media(min-width: 768px) {
+      display: grid;
+      grid-template-columns: repeat(15, 1fr);
+      column-gap: 24px;
+    }
+  }
+
+  .swiper-slide {
+    height: auto;
+
+    @media(min-width: 768px) {
+      grid-column: 3 span;
+    }
+  }
+
+  &Card {
+    box-shadow: 0 0 30px 0 rgba(0, 0, 0, 0.1);
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+
+    &::before {
+      counter-increment: step-counter;
+      /* Увеличиваем счетчик для каждого stepsCard */
+      content: counter(step-counter);
+      font-weight: 700;
+      font-size: 200px;
+      text-align: right;
+      color: #d1ba94;
+      opacity: 0.2;
+      position: absolute;
+      top: -6px;
+      right: -23px;
+    }
+
+    &--order {
+      box-shadow: 0 0 30px 0 rgba(0, 0, 0, 0.1);
+      background: #faf6ee;
+    }
+
+    &Title {
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+
+    &Descr {
+      font-weight: 300;
+      font-size: 14px;
+      color: #737373;
+      margin-bottom: 15px;
+    }
+  }
+}

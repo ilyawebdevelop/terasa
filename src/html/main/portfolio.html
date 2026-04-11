@@ -1,13 +1,17 @@
-<section class="sect bg--gray">
+<section class="sect bg--gray overflow-hidden">
   <div class="container">
 
-    <div class="sectHead">
+    <div class="sectHead d-sm-flex justify-content-sm-between">
       <h2 class="h2 uk-text-center">
         Наши работы
       </h2>
+
+      <img class="tap-icon d-sm-block d-none" src="@img/icons/tap.svg" alt="icon">
+
     </div>
 
-    <ul class="uk-subnav uk-subnav-pill uk-flex uk-flex-center text-tabs-nav uk-margin-medium-bottom"
+    <ul
+      class="uk-subnav uk-subnav-pill uk-flex uk-flex-center text-tabs-nav mb-50 mb-lg-25 uk-margin-remove-left uk-margin-remove-right"
       uk-switcher="connect: .portfolio-tabs">
       <li><a href="#">Все проекты</a></li>
       <li><a href="#">Ограждения</a></li>
@@ -26,331 +30,488 @@
             <div class="swiper-slide portfolioSlide swiper-slide-lg">
               <div class="portfolioSlideBottom">
 
-                <a href="#" class="portfolioCardLg" style="background-image: url('@img/admin/portfolio/image-1.jpg');">
+                <div class="portfolioCardLg" style="background-image: url('@img/admin/portfolio/image-1.jpg');">
                   <div class="portfolioCardContent">
-                    <div class="portfolioCardTitle">Терраса без кровли, пос. Брайт Парк</div>
-                    <div class="portfolioCardMatherials">
+                    <a href="#" class="portfolioCardTitle">Терраса без кровли, пос. Брайт Парк</a>
+                    <div class="portfolioCardMatherials uk-button">
                       <img src="@img/icons/matherials.svg" alt="icon">
                       Используемые материалы
                     </div>
+                    <div class="matherialBlock matherialBlock--lg" uk-drop="mode: click; pos: top-left;">
+                      <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                        <img src="@img/admin/cat/image-1.png" alt="image" class="matherialBlockItemImg">
+                        <div class="uk-flex uk-flex-column gap-10 w-100">
+                          <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                            (10*140*2000)</span>
+                          <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                            <span>от 2 349 ₽/м2</span>
+                            <img src="@img/icons/arrow-btn-gray.svg" alt="icon">
+                          </div>
+                        </div>
+                      </a>
+                      <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                        <img src="@img/admin/cat/image-4.png" alt="image" class="matherialBlockItemImg">
+                        <div class="uk-flex uk-flex-column gap-10 w-100">
+                          <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                            (10*140*2000)</span>
+                          <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                            <span>от 12 349 ₽/м2</span>
+                            <img src="@img/icons/arrow-btn-gray.svg" alt="icon">
+                          </div>
+                        </div>
+                      </a>
+                    </div>
                   </div>
-                  <div class="stocksCardArrow round-btn round-btn--white">
+                  <a href="#" class="stocksCardArrow round-btn round-btn--white">
                     <img src="@img/icons/arrow-btn.svg" alt="icon">
-                  </div>
-                </a>
+                  </a>
+                </div>
 
               </div>
 
             </div>
 
             <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="@img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
+              <div class="portfolioCard">
+                <a class="portfolioCardImageW" href="#">
+                  <img src="@img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
+                </a>
+
+                <a href="#" class="portfolioCardTitle">
+                  Вертикальный глухой забор из ДПК, пос. Ковалинский
+                </a>
+                <div class="portfolioCardMatherials uk-button">
                   <img src="@img/icons/matherials.svg" alt="icon">
                   Используемые материалы
                 </div>
-                <button class="button button--brown-light px-20 rounded-10">
+                <div class="matherialBlock" uk-drop="mode: click; pos: top-left;">
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="@img/admin/cat/image-1.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 2 349 ₽/м2</span>
+                        <img src="@img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="@img/admin/cat/image-4.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 12 349 ₽/м2</span>
+                        <img src="@img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <a href="#" class="button button--brown-light px-20 rounded-10">
                   Подробнее
                   <img src="@img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
+                </a>
+              </div>
             </div>
 
             <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="@img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
+              <div class="portfolioCard">
+                <a class="portfolioCardImageW" href="#">
+                  <img src="@img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
+                </a>
+
+                <a href="#" class="portfolioCardTitle">
+                  Вертикальный глухой забор из ДПК, пос. Ковалинский Вертикальный глухой забор из ДПК, пос. Ковалинский
+                </a>
+                <div class="portfolioCardMatherials uk-button">
                   <img src="@img/icons/matherials.svg" alt="icon">
                   Используемые материалы
                 </div>
-                <button class="button button--brown-light px-20 rounded-10">
+                <div class="matherialBlock" uk-drop="mode: click; pos: top-left;">
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="@img/admin/cat/image-4.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 12 349 ₽/м2</span>
+                        <img src="@img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="@img/admin/cat/image-1.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 2 349 ₽/м2</span>
+                        <img src="@img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <a href="#" class="button button--brown-light px-20 rounded-10">
                   Подробнее
                   <img src="@img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
+                </a>
+              </div>
             </div>
 
             <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="@img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
+              <div class="portfolioCard">
+                <a class="portfolioCardImageW" href="#">
+                  <img src="@img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
+                </a>
+
+                <a href="#" class="portfolioCardTitle">
+                  Вертикальный глухой забор из ДПК, пос. Ковалинский Вертикальный глухой забор из ДПК, пос. Ковалинский
+                </a>
+                <div class="portfolioCardMatherials uk-button">
                   <img src="@img/icons/matherials.svg" alt="icon">
                   Используемые материалы
                 </div>
-                <button class="button button--brown-light px-20 rounded-10">
+                <div class="matherialBlock" uk-drop="mode: click; pos: top-left;">
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="@img/admin/cat/image-4.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 12 349 ₽/м2</span>
+                        <img src="@img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="@img/admin/cat/image-1.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 2 349 ₽/м2</span>
+                        <img src="@img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <a href="#" class="button button--brown-light px-20 rounded-10">
                   Подробнее
                   <img src="@img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
+                </a>
+              </div>
             </div>
 
             <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="@img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
-                  <img src="@img/icons/matherials.svg" alt="icon">
-                  Используемые материалы
-                </div>
-                <button class="button button--brown-light px-20 rounded-10">
-                  Подробнее
-                  <img src="@img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
-            </div>
+              <div class="portfolioCard">
+                <a class="portfolioCardImageW" href="#">
+                  <img src="@img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
+                </a>
 
-            <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="@img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
+                <a href="#" class="portfolioCardTitle">
+                  Вертикальный глухой забор из ДПК, пос. Ковалинский
+                </a>
+                <div class="portfolioCardMatherials uk-button">
                   <img src="@img/icons/matherials.svg" alt="icon">
                   Используемые материалы
                 </div>
-                <button class="button button--brown-light px-20 rounded-10">
+                <div class="matherialBlock" uk-drop="mode: click; pos: top-left;">
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="@img/admin/cat/image-1.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 2 349 ₽/м2</span>
+                        <img src="@img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="@img/admin/cat/image-4.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 12 349 ₽/м2</span>
+                        <img src="@img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <a href="#" class="button button--brown-light px-20 rounded-10">
                   Подробнее
                   <img src="@img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
-            </div>
-
-            <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="@img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
-                  <img src="@img/icons/matherials.svg" alt="icon">
-                  Используемые материалы
-                </div>
-                <button class="button button--brown-light px-20 rounded-10">
-                  Подробнее
-                  <img src="@img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
-            </div>
-
-            <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="@img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
-                  <img src="@img/icons/matherials.svg" alt="icon">
-                  Используемые материалы
-                </div>
-                <button class="button button--brown-light px-20 rounded-10">
-                  Подробнее
-                  <img src="@img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
-            </div>
-
-            <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="@img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
-                  <img src="@img/icons/matherials.svg" alt="icon">
-                  Используемые материалы
-                </div>
-                <button class="button button--brown-light px-20 rounded-10">
-                  Подробнее
-                  <img src="@img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
+                </a>
+              </div>
             </div>
 
           </div>
-          <div class="navArrowW uk-margin-top">
-            <button class="navArrow navArrow--black navArrowPrev rounded-10">
-              <svg style="width: 7px; height: 13px;">
-                <use xlink:href="img/icons/icons.svg#slider-prev"></use>
-              </svg>
-            </button>
-            <div class="swiper-pagination"></div>
-            <button class="navArrow navArrow--black navArrowNext rounded-10">
-              <svg style="width: 7px; height: 13px;">
-                <use xlink:href="img/icons/icons.svg#slider-next"></use>
-              </svg>
-            </button>
+          <div class="swiper-pagination"></div>
+          <div class="uk-flex uk-margin-top">
+            <div class="navArrowW d-lg-none">
+              <button class="navArrow navArrow--black navArrowPrev rounded-10">
+                <svg style="width: 7px; height: 13px;">
+                  <use xlink:href="img/icons/icons.svg#slider-prev"></use>
+                </svg>
+              </button>
+
+              <button class="navArrow navArrow--black navArrowNext rounded-10">
+                <svg style="width: 7px; height: 13px;">
+                  <use xlink:href="img/icons/icons.svg#slider-next"></use>
+                </svg>
+              </button>
+            </div>
+
+            <a href="#" class="button button--brown rounded-10 portfolioBtnAll" type="button">
+              Смотреть все проекты
+            </a>
           </div>
+
         </div>
 
       </div>
       <div class="sliderW">
 
         <div class="swiper portfolioSlider">
-          <div class="swiper-wrapper">       
+          <div class="swiper-wrapper">
 
             <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="@img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
+              <div class="portfolioCard">
+                <a class="portfolioCardImageW" href="#">
+                  <img src="@img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
+                </a>
+
+                <a href="#" class="portfolioCardTitle">
+                  Вертикальный глухой забор из ДПК, пос. Ковалинский
+                </a>
+                <div class="portfolioCardMatherials uk-button">
                   <img src="@img/icons/matherials.svg" alt="icon">
                   Используемые материалы
                 </div>
-                <button class="button button--brown-light px-20 rounded-10">
+                <div class="matherialBlock" uk-drop="mode: click; pos: top-left;">
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="@img/admin/cat/image-1.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 2 349 ₽/м2</span>
+                        <img src="@img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="@img/admin/cat/image-4.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 12 349 ₽/м2</span>
+                        <img src="@img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <a href="#" class="button button--brown-light px-20 rounded-10">
                   Подробнее
                   <img src="@img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
+                </a>
+              </div>
             </div>
 
             <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="@img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
+              <div class="portfolioCard">
+                <a class="portfolioCardImageW" href="#">
+                  <img src="@img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
+                </a>
+
+                <a href="#" class="portfolioCardTitle">
+                  Вертикальный глухой забор из ДПК, пос. Ковалинский Вертикальный глухой забор из ДПК, пос. Ковалинский
+                </a>
+                <div class="portfolioCardMatherials uk-button">
                   <img src="@img/icons/matherials.svg" alt="icon">
                   Используемые материалы
                 </div>
-                <button class="button button--brown-light px-20 rounded-10">
+                <div class="matherialBlock" uk-drop="mode: click; pos: top-left;">
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="@img/admin/cat/image-4.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 12 349 ₽/м2</span>
+                        <img src="@img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="@img/admin/cat/image-1.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 2 349 ₽/м2</span>
+                        <img src="@img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <a href="#" class="button button--brown-light px-20 rounded-10">
                   Подробнее
                   <img src="@img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
+                </a>
+              </div>
             </div>
 
             <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="@img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
+              <div class="portfolioCard">
+                <a class="portfolioCardImageW" href="#">
+                  <img src="@img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
+                </a>
+
+                <a href="#" class="portfolioCardTitle">
+                  Вертикальный глухой забор из ДПК, пос. Ковалинский Вертикальный глухой забор из ДПК, пос. Ковалинский
+                </a>
+                <div class="portfolioCardMatherials uk-button">
                   <img src="@img/icons/matherials.svg" alt="icon">
                   Используемые материалы
                 </div>
-                <button class="button button--brown-light px-20 rounded-10">
+                <div class="matherialBlock" uk-drop="mode: click; pos: top-left;">
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="@img/admin/cat/image-4.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 12 349 ₽/м2</span>
+                        <img src="@img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="@img/admin/cat/image-1.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 2 349 ₽/м2</span>
+                        <img src="@img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <a href="#" class="button button--brown-light px-20 rounded-10">
                   Подробнее
                   <img src="@img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
+                </a>
+              </div>
             </div>
 
             <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="@img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
+              <div class="portfolioCard">
+                <a class="portfolioCardImageW" href="#">
+                  <img src="@img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
+                </a>
+
+                <a href="#" class="portfolioCardTitle">
+                  Вертикальный глухой забор из ДПК, пос. Ковалинский
+                </a>
+                <div class="portfolioCardMatherials uk-button">
                   <img src="@img/icons/matherials.svg" alt="icon">
                   Используемые материалы
                 </div>
-                <button class="button button--brown-light px-20 rounded-10">
+                <div class="matherialBlock" uk-drop="mode: click; pos: top-left;">
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="@img/admin/cat/image-1.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 2 349 ₽/м2</span>
+                        <img src="@img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="@img/admin/cat/image-4.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 12 349 ₽/м2</span>
+                        <img src="@img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <a href="#" class="button button--brown-light px-20 rounded-10">
                   Подробнее
                   <img src="@img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
+                </a>
+              </div>
             </div>
 
             <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="@img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
-                  <img src="@img/icons/matherials.svg" alt="icon">
-                  Используемые материалы
-                </div>
-                <button class="button button--brown-light px-20 rounded-10">
-                  Подробнее
-                  <img src="@img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
-            </div>
+              <div class="portfolioCard">
+                <a class="portfolioCardImageW" href="#">
+                  <img src="@img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
+                </a>
 
-            <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="@img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
+                <a href="#" class="portfolioCardTitle">
+                  Вертикальный глухой забор из ДПК, пос. Ковалинский Вертикальный глухой забор из ДПК, пос. Ковалинский
+                </a>
+                <div class="portfolioCardMatherials uk-button">
                   <img src="@img/icons/matherials.svg" alt="icon">
                   Используемые материалы
                 </div>
-                <button class="button button--brown-light px-20 rounded-10">
+                <div class="matherialBlock" uk-drop="mode: click; pos: top-left;">
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="@img/admin/cat/image-4.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 12 349 ₽/м2</span>
+                        <img src="@img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="@img/admin/cat/image-1.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 2 349 ₽/м2</span>
+                        <img src="@img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <a href="#" class="button button--brown-light px-20 rounded-10">
                   Подробнее
                   <img src="@img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
-            </div>
-
-            <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="@img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
-                  <img src="@img/icons/matherials.svg" alt="icon">
-                  Используемые материалы
-                </div>
-                <button class="button button--brown-light px-20 rounded-10">
-                  Подробнее
-                  <img src="@img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
-            </div>
-
-            <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="@img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
-                  <img src="@img/icons/matherials.svg" alt="icon">
-                  Используемые материалы
-                </div>
-                <button class="button button--brown-light px-20 rounded-10">
-                  Подробнее
-                  <img src="@img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
+                </a>
+              </div>
             </div>
 
           </div>
-          <div class="navArrowW uk-margin-top">
+          <div class="navArrowW uk-margin-top d-lg-none">
             <button class="navArrow navArrow--black navArrowPrev rounded-10">
               <svg style="width: 7px; height: 13px;">
                 <use xlink:href="img/icons/icons.svg#slider-prev"></use>
               </svg>
             </button>
-            <div class="swiper-pagination"></div>
+
             <button class="navArrow navArrow--black navArrowNext rounded-10">
               <svg style="width: 7px; height: 13px;">
                 <use xlink:href="img/icons/icons.svg#slider-next"></use>
               </svg>
             </button>
           </div>
+          <div class="swiper-pagination"></div>
         </div>
 
       </div>
@@ -363,6 +524,8 @@
       <div>Bazinga!</div>
       <div>Bazinga!</div>
     </div>
+
+
 
   </div>
 </section>

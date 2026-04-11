@@ -1,4 +1,7 @@
 .advMain {
+  @media(max-width: 575px){
+    overflow: hidden;
+  }
   .sectHead {
     max-width: 450px;
   }
@@ -7,6 +10,21 @@
     max-width: 1700px;
     position: relative;
     left: -105px;
+
+    @media(max-width: 991px) {
+      max-width: 720px;
+      left: unset;
+    }
+
+    @media(max-width: 767px) {
+      max-width: 540px;
+    }
+
+    @media(max-width: 575px) {
+      max-width: 100%;
+      padding-left: 15px;
+      padding-right: 15px;
+    }
   }
 
   &W {
@@ -18,15 +36,46 @@
     grid-column: 6 span;
     padding-right: 60px;
 
+    @media(max-width: 1600px) {
+      padding-right: 30px;
+    }
+
+    @media(max-width: 991px) {
+      grid-column: 12 span;
+      padding-right: 0;
+      margin-bottom: 25px;
+    }
+
+    @media(max-width: 575px) {
+      margin-left: -15px;
+      margin-right: -15px;
+    }
+
     img {
       border-radius: 0 16px 16px 0;
       height: 540px;
       object-fit: cover;
+
+      @media(max-width: 991px) {
+        border-bottom-left-radius: 16px;
+        border-top-left-radius: 16px;
+        height: 400px;
+        width: 100%;
+      }
+
+      @media(max-width: 575px) {
+        border-radius: 0;
+        height: auto;
+      }
     }
   }
 
   &Content {
     grid-column: 6 span;
+
+    @media(max-width: 991px) {
+      grid-column: 12 span;
+    }
   }
 
   &Slider {
@@ -38,6 +87,18 @@
     padding-left: 30px;
     margin-left: -30px;
 
+    @media(max-width: 991px) {
+      margin-right: 0;
+      margin-left: 0;
+      padding-left: 0;
+      margin-right: 0;
+      padding-right: 0;
+    }
+    @media(max-width: 575px){
+      overflow: visible;
+      padding-right: 50px;
+    }
+
     &W {
       display: flex;
       align-items: center;
@@ -47,14 +108,21 @@
     .swiper-slide {
       padding-left: 12px;
       padding-right: 12px;
+      @media(max-width: 575px){
+        padding-left: 0;
+        padding-right: 0;
+      }
       .advMainItem {
         padding: 25px;
-        box-shadow: 0 0 30px 0 rgba(0, 0, 0, 0.1);
+        box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
         background: #fff;
         border-radius: 12px;
 
         &:not(:last-child) {
           margin-bottom: 24px;
+          @media(max-width: 991px){
+            margin-bottom: 10px;
+          }
         }
 
         img {
@@ -66,6 +134,10 @@
           margin-bottom: 20px;
           font-size: 20px;
           font-weight: 300;
+          @media(max-width: 991px){
+            margin-top: 15px;
+            margin-bottom: 15px;
+          }
         }
 
         &Descr {
@@ -78,6 +150,39 @@
 
     .swiper-pagination {
       display: none;
+      position: relative;
+      bottom: 0;
+      margin-top: 15px;
+      @media(max-width: 991px){
+        display: flex;
+      }
+      &-bullet {
+        background-color: #B1B1B1;
+        &-active {
+          background-color: #000000;
+        }
+      }
     }
+  }
+
+  .navArrow {
+    @media(max-width: 991px) {
+      display: none;
+    }
+  }
+}
+
+.service-adv {
+  overflow: hidden;
+
+  .cartAdv {
+    position: relative;
+  }
+
+  .serv-adv-bg {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 50%;
   }
 }

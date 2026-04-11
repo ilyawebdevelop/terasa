@@ -23,39 +23,39 @@
 		<!-- Header -->
 <header class="header" id="header">
   <div class="headerT">
-    <div class="container">
-      <div class="headerTW">
-        <div class="uk-inline headerCities">
-          <button class="button button--transparent-brown rounded-10 h-44" type="button">
-            <img src="img/icons/place.svg" alt="icon">
-            Казань
-          </button>
-          <div class="headerCitiesMenu" uk-dropdown="mode: click">
-            <ul>
-              <li>
-                <a href="#">
-                  <img src="img/icons/place.svg" alt="icon">
-                  Санкт-Петербург
-                </a>
-              </li>
-              <li>
-                <a href="#">
-                  <img src="img/icons/place.svg" alt="icon">
-                  Москва
-                </a>
-              </li>
-            </ul>
-          </div>
+  <div class="container">
+    <div class="headerTW">
+      <div class="uk-inline headerCities">
+        <button class="button button--transparent-brown rounded-10 h-44" type="button">
+          <img src="img/icons/place.svg" alt="icon">
+          Казань
+        </button>
+        <div class="headerCitiesMenu" uk-dropdown="mode: click">
+          <ul>
+            <li>
+              <a href="#">
+                <img src="img/icons/place.svg" alt="icon">
+                Санкт-Петербург
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <img src="img/icons/place.svg" alt="icon">
+                Москва
+              </a>
+            </li>
+          </ul>
         </div>
-
-        <div class="headerTContacts">
-          <span>Казань, ул. Мансура Хасанова, д. 15</span>
-          <a class="fz-20 color-black" href="tel:+78432121854">+7 (843) 212-18-54</a>
-        </div>
-
       </div>
+
+      <div class="headerTContacts">
+        <span>Казань, ул. Мансура Хасанова, д. 15</span>
+        <a class="fz-20 color-black" href="tel:+78432121854">+7 (843) 212-18-54</a>
+      </div>
+
     </div>
   </div>
+</div>
   <div class="headerB">
     <div class="container">
       <div class="headerBW">
@@ -63,88 +63,321 @@
           <a href="#" class="headerLogo">
             <img src="img/admin/logo/logo.svg" alt="logo">
           </a>
-          <button class="headerCatalogBtn button button--brown-light rounded-10">
+          <button class="headerCatalogBtn button button--brown-light rounded-10 d-lg-none">
             Каталог
             <img src="img/icons/btn-line.svg" alt="icon">
           </button>
+          <div class="headerCatalog uk-dropdown-large" uk-dropdown="mode: click;">
+
+            <div class="headerCatalogGrid">
+              <nav class="catalogNav">
+                <ul>
+                  <li><a href="#">Террасная доска</a></li>
+                  <li><a href="#">Ограждения</a></li>
+                  <li><a href="#">Реечные панели и фасадная доска</a></li>
+                  <li><a href="#">Заборная доска</a></li>
+                  <li><a href="#">Грядки</a></li>
+                  <li><a href="#">Кресла</a></li>
+                </ul>
+              </nav>
+
+              <img src="img/admin/intro/image-1.jpg" alt="image" class="headerCatalogImage catalogGridCol">
+
+              <div class="catalogCalcW">
+                <a href="#" class="catalogCalcLink">
+                  <img src="img/icons/calc.svg" alt="icon">
+                  <div class="catalogCalcLinkText">
+                    <div class="catalogCalcLinkTitle">Калькулятор террасы</div>
+                    <div class="catalogCalcLinkBtn">
+                      Перейти
+                      <img src="img/icons/btn-arrow-brown.svg" alt="icon">
+                    </div>
+                  </div>
+                </a>
+                <a href="#" class="catalogCalcLink">
+                  <img src="img/icons/color.svg" alt="icon">
+                  <div class="catalogCalcLinkText">
+                    <div class="catalogCalcLinkTitle">Подбор по цвету</div>
+                    <div class="catalogCalcLinkBtn">
+                      Выбрать цвет
+                      <img src="img/icons/btn-arrow-brown.svg" alt="icon">
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+            </div>
+
+          </div>
         </div>
         <nav class="headerBNav">
-          <ul>
-            <li>
-              <a href="#">
-                Услуги
-              </a>
-            </li>
-            <li class="has-submenu">
-              <a href="#">
-                Проекты
-              </a>
-              <ul class="sub-menu">
-                <li>
-                  <a href="#">Терраса на эксплуатируемой кровле</a>
-                </li>
-                <li>
-                  <a href="#">Проект 2</a>
-                </li>
-                <li>
-                  <a href="#">Проект 3</a>
-                </li>
-                <li>
-                  <a href="#">Проект 4</a>
-                </li>
-              </ul>
-            </li>
-            <li>
-              <a href="#">
-                О компании
-              </a>
-            </li>
-            <li class="has-submenu">
-              <a href="#">
-                Еще
-              </a>
-              <ul class="sub-menu">
-                <li>
-                  <a href="#">
-                    Доставка
-                  </a>
-                </li>
-                <li>
-                  <a href="#">
-                    Сервисный центр
-                  </a>
-                </li>
-                <li>
-                  <a href="#">
-                    Сезонное хранение
-                  </a>
-                </li>
-                <li>
-                  <a href="#">
-                    Консультация
-                  </a>
-                </li>
-                <li>
-                  <a href="#">
-                    Замер и расчет
-                  </a>
-                </li>
-              </ul>
-            </li>
-          </ul>
-        </nav>
+  <ul>
+    <li>
+      <a href="#">
+        Услуги
+      </a>
+    </li>
+    <li class="has-submenu">
+      <a href="#">
+        Проекты
+      </a>
+      <ul class="sub-menu">
+        <li>
+          <a href="#">Терраса на эксплуатируемой кровле</a>
+        </li>
+        <li>
+          <a href="#">Проект 2</a>
+        </li>
+        <li>
+          <a href="#">Проект 3</a>
+        </li>
+        <li>
+          <a href="#">Проект 4</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href="#">
+        О компании
+      </a>
+    </li>
+    <li class="has-submenu">
+      <a href="#">
+        Еще
+      </a>
+      <ul class="sub-menu">
+        <li>
+          <a href="#">
+            Доставка
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            Сервисный центр
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            Сезонное хранение
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            Консультация
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            Замер и расчет
+          </a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</nav>
         <div class="headerBR">
-          <button class="button button--brown rounded-10" type="button">
-            Заказать расчет
+  <button class="button button--brown rounded-10 d-lg-none" type="button" data-fancybox data-src="#modalOrder">
+    Заказать расчет
+  </button>
+  <a href="tel:+78432121854" class="headerPhone round-btn round-btn--transparent-brown d-none d-lg-flex">
+    <img src="img/icons/phone.svg" alt="icon">
+  </a>
+  <button class="headerWishlistBtn round-btn round-btn--transparent-brown">
+    <img src="img/icons/heart.svg" alt="icon">
+  </button>
+  <button class="headerCartBtn round-btn round-btn--transparent-brown">
+    <img src="img/icons/cart.svg" alt="icon">
+    <span class="count">2</span>
+  </button>
+  <button class="headerBurger round-btn round-btn--brown d-none d-lg-flex">
+    <img src="img/icons/burger.svg" alt="icon">
+  </button>
+  <div class="headerMobile uk-dropdown-large" uk-dropdown="mode: click; pos: bottom-right;">
+    <nav class="headerMobileNav">
+      <ul>
+        <li>
+          <a href="#">Каталог</a>
+          <button class="mobile-submenu-btn" uk-toggle="target: .menu-inner">
+            <img src="img/icons/arrow-btn.svg" alt="icon">
           </button>
-          <button class="headerWishlistBtn round-btn round-btn--transparent-brown">
-            <img src="img/icons/heart.svg" alt="icon">
+          <div class="menu-inner" uk-dropdown="mode: click; toggle: .menu-inner-prev;">
+            <nav class="headerMobileNav">
+              <ul>
+                <li>
+                  <a class="menu-inner-prev uk-flex gap-15" href="#">
+                    <img src="img/icons/arrow-prev.svg" alt="icon">
+                    Каталог
+                  </a>
+                </li>
+
+                <li>
+                  <a href="#">Террасная доска</a>
+                </li>
+                <li>
+                  <a href="#">Ограждения</a>
+                </li>
+                <li>
+                  <a href="#">Ступени и завершающие доски</a>
+                </li>
+                <li>
+                  <a href="#">Заборная доска</a>
+                </li>
+                <li>
+                  <a href="#">Реечные панели и фасадная доска</a>
+                </li>
+                <li>
+                  <a href="#">Комплектующие</a>
+                </li>
+                <li>
+                  <a href="#">Грядки из ДПК</a>
+                </li>
+              </ul>
+            </nav>
+            <div class="headerMobileFooter mt-30">
+              <button class="button button--transparent-brown rounded-10 h-44 mb-30" type="button">
+                <img src="img/icons/place.svg" alt="icon">
+                Казань
+              </button>
+              <div class="headerCitiesMenu" uk-dropdown="mode: click">
+                <ul>
+                  <li>
+                    <a href="#">
+                      <img src="img/icons/place.svg" alt="icon">
+                      Санкт-Петербург
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#">
+                      <img src="img/icons/place.svg" alt="icon">
+                      Москва
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="headerTContacts headerTContacts--sm mb-30">
+                <span>Казань, ул. Мансура Хасанова, д. 15</span>
+                <a class="fz-20 color-black" href="tel:+78432121854">+7 (843) 212-18-54</a>
+              </div>
+              <button class="button button--brown rounded-8 w-100">
+                Заказать расчет
+              </button>
+            </div>
+          </div>
+        </li>
+        <li>
+          <a href="#">Услуги</a>
+          <button class="mobile-submenu-btn" uk-toggle="target: .menu-inner-services">
+            <img src="img/icons/arrow-btn.svg" alt="icon">
           </button>
-          <button class="headerCartBtn round-btn round-btn--transparent-brown">
-            <img src="img/icons/cart.svg" alt="icon">
-            <span class="count">2</span>
-          </button>
-        </div>
+          <div class="menu-inner-services" uk-dropdown="mode: click; toggle: .menu-inner-prev-services;">
+            <nav class="headerMobileNav">
+              <ul>
+                <li>
+                  <a class="menu-inner-prev-services uk-flex gap-15" href="#">
+                    <img src="img/icons/arrow-prev.svg" alt="icon">
+                    Услуги
+                  </a>
+                </li>
+                <li>
+                  <a href="#">Монтаж террас, беседок и веранд под ключ</a>
+                </li>
+                <li>
+                  <a href="#">Гарантия и обслуживание</a>
+                </li>
+                <li>
+                  <a href="#">Шеф-монтаж</a>
+                </li>
+                <li>
+                  <a href="#">Сезонное хранение</a>
+                </li>
+                <li>
+                  <a href="#">Замер и расчет</a>
+                </li>
+                <li>
+                  <a href="#">Консультация</a>
+                </li>
+              </ul>
+            </nav>
+            <div class="headerMobileFooter mt-30">
+              <button class="button button--transparent-brown rounded-10 h-44 mb-30" type="button">
+                <img src="img/icons/place.svg" alt="icon">
+                Казань
+              </button>
+              <div class="headerCitiesMenu" uk-dropdown="mode: click">
+                <ul>
+                  <li>
+                    <a href="#">
+                      <img src="img/icons/place.svg" alt="icon">
+                      Санкт-Петербург
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#">
+                      <img src="img/icons/place.svg" alt="icon">
+                      Москва
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="headerTContacts headerTContacts--sm mb-30">
+                <span>Казань, ул. Мансура Хасанова, д. 15</span>
+                <a class="fz-20 color-black" href="tel:+78432121854">+7 (843) 212-18-54</a>
+              </div>
+              <button class="button button--brown rounded-8 w-100">
+                Заказать расчет
+              </button>
+            </div>
+          </div>
+        </li>
+        <li>
+          <a href="#">Главная</a>
+        </li>
+        <li>
+          <a href="#">О компании</a>
+        </li>
+        <li>
+          <a href="#">Сотрудничество</a>
+        </li>
+        <li>
+          <a href="#">Портфолио</a>
+        </li>
+        <li>
+          <a href="#">Контакты</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="headerMobileFooter mt-30">
+      <button class="button button--transparent-brown rounded-10 h-44 mb-30" type="button">
+        <img src="img/icons/place.svg" alt="icon">
+        Казань
+      </button>
+      <div class="headerCitiesMenu" uk-dropdown="mode: click">
+        <ul>
+          <li>
+            <a href="#">
+              <img src="img/icons/place.svg" alt="icon">
+              Санкт-Петербург
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <img src="img/icons/place.svg" alt="icon">
+              Москва
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="headerTContacts headerTContacts--sm mb-30">
+        <span>Казань, ул. Мансура Хасанова, д. 15</span>
+        <a class="fz-20 color-black" href="tel:+78432121854">+7 (843) 212-18-54</a>
+      </div>
+      <button class="button button--brown rounded-8 w-100">
+        Заказать расчет
+      </button>
+    </div>
+
+  </div>
+</div>
       </div>
     </div>
   </div>
@@ -167,9 +400,58 @@
             </div>
           </div>
           <div class="introSlideB">
-            <a href="#" class="button button--white rounded-10">
+
+            <div class="swiper stocksSlider stocksSlider--sm mb-30">
+              <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                  <a href="#" class="stocksCard stocksCard--lg" style="background-color: #faf6ee;">
+                    <div class="stocksCardTitle uk-margin-bottom uk-margin-bottom-sm-15">
+                      Террасная доска POLIVAN DENPASAR BRUSHING MIX
+                    </div>
+                    <span class="stocksCardPrice">от 2345 ₽ / шт.</span>
+                    <div class="stocksCardArrow round-btn round-btn--white uk-margin-top uk-margin-top-sm-15">
+                      <img src="img/icons/arrow-btn.svg" alt="icon">
+                    </div>
+                    <img src="img/admin/stocks/stocks-image.png" alt="image" class="stocksCardImage">
+                  </a>
+                </div>
+
+                <div class="swiper-slide">
+                  <a href="#" class="stocksCard stocksCard--linear-white uk-height-50"
+                    style="background-color: #faf6ee; background-image: url('img/admin/stocks/image-1.jpg');">
+                    <div class="stocksCardTitle uk-margin-bottom">
+                      Название акции
+                    </div>
+                    <div class="stocksCardArrow round-btn round-btn--white uk-margin-top uk-margin-top-sm-0">
+                      <img src="img/icons/arrow-btn.svg" alt="icon">
+                    </div>
+                  </a>
+                </div>
+
+                <div class="swiper-slide">
+                  <a href="#" class="stocksCard uk-height-50" style="background-color: #faf6ee;">
+                    <div class="stocksCardTitle uk-margin-bottom">
+                      Второе название акции Второе название акции
+                    </div>
+                    <div class="stocksCardArrow round-btn round-btn--white uk-margin-top uk-margin-top-sm-0">
+                      <img src="img/icons/arrow-btn.svg" alt="icon">
+                    </div>
+                    <img src="img/admin/stocks/stocks-image-2.png" alt="image"
+                      class="stocksCardImage stocksCardImage--sm">
+                  </a>
+                </div>
+
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+
+            <a href="#" class="button button--white rounded-10 introSlideBtnLg">
               Узнать подробнее
               <img src="img/icons/arrow-btn.svg" alt="icon">
+            </a>
+            <a href="#" class="button button--white rounded-10 introSlideBtnSm">
+              Связаться с менеджером
             </a>
           </div>
         </div>
@@ -193,7 +475,6 @@
         </div>
 
       </div>
-      <div class="swiper-pagination"></div>
       <div class="navArrowW">
         <button class="navArrow navArrowPrev">
           <img src="img/icons/slider-prev.svg" alt="icon">
@@ -205,7 +486,7 @@
     </div>
   </div>
 </section>
-			<section class="stocks sect pt-0">
+			<section class="stocks sect pt-0 stocks--lg">
   <div class="container">
     <div class="stocksGrid uk-grid-small" uk-grid>
       
@@ -250,15 +531,20 @@
   <div class="container">
 
     <div class="uk-grid-small" uk-grid>
-      <div class="uk-width-1-4 uk-flex uk-flex-column">
+      <div class="uk-width-1-4@l uk-width-1-1 uk-flex uk-flex-column">
 
-        <div class="sectHead">
+        <div class="sectHead display-lg-flex justify-content-lg-between">
           <h2 class="h2">
             Продукция
           </h2>
+          <a href="#" class="text-link uk-margin-auto-top shopArchiveBtn-sm">
+            Все товары
+            <img src="img/icons/arrow-btn.svg" alt="icon">
+          </a>
         </div>
 
-        <ul class="uk-subnav uk-subnav-pill brown-transp-tabs-nav uk-margin-bottom" uk-switcher="connect: .catalog-tabs">
+        <ul class="uk-subnav uk-subnav-pill brown-transp-tabs-nav uk-margin-bottom d-lg-none"
+          uk-switcher="connect: .catalog-tabs">
           <li><a href="#">Террасная доска</a></li>
           <li><a href="#">Ограждения</a></li>
           <li><a href="#">Реечные панели и фасадная доска</a></li>
@@ -267,13 +553,13 @@
           <li><a href="#">Кресла</a></li>
         </ul>
 
-        <a href="#" class="text-link uk-margin-auto-top">
+        <a href="#" class="text-link uk-margin-auto-top d-lg-none">
           Все товары
           <img src="img/icons/arrow-btn.svg" alt="icon">
         </a>
 
       </div>
-      <div class="uk-width-3-4">
+      <div class="uk-width-3-4@l uk-width-1-1 d-lg-none">
 
         <div class="uk-switcher catalog-tabs uk-margin">
           <div class="sliderW">
@@ -593,18 +879,80 @@
       </div>
     </div>
 
+    <div class="catGrid catGrid--lg">
+
+      <a href="#" class="catCard catCard--full">
+        <img src="img/admin/cat/image-1.png" alt="image" class="catCardImg">
+        <div class="catCardTitle">
+          Террасная доска
+        </div>
+        <div class="catCardPrice">
+          от 2390 ₽/м²
+        </div>
+      </a>
+      <a href="#" class="catCard">
+        <img src="img/admin/cat/image-5.png" alt="image" class="catCardImg">
+        <div class="catCardTitle">
+          Ограждения
+        </div>
+        <div class="catCardPrice">
+          от 2390 ₽/м²
+        </div>
+      </a>
+      <a href="#" class="catCard">
+        <img src="img/admin/cat/image-6.png" alt="image" class="catCardImg">
+        <div class="catCardTitle">
+          Заборная доска
+        </div>
+        <div class="catCardPrice">
+          от 2390 ₽/м²
+        </div>
+      </a>
+      <a href="#" class="catCard catCard--full">
+        <img src="img/admin/cat/image-7.png" alt="image" class="catCardImg">
+        <div class="catCardTitle">
+          Реечные панели и фасадная доска
+        </div>
+        <div class="catCardPrice">
+          от 2390 ₽/м²
+        </div>
+      </a>
+      <a href="#" class="catCard">
+        <img src="img/admin/cat/image-8.png" alt="image" class="catCardImg">
+        <div class="catCardTitle">
+          Грядки
+        </div>
+        <div class="catCardPrice">
+          от 2390 ₽/м²
+        </div>
+      </a>
+      <a href="#" class="catCard">
+        <img src="img/admin/cat/image-9.png" alt="image" class="catCardImg">
+        <div class="catCardTitle">
+          Кресла
+        </div>
+        <div class="catCardPrice">
+          от 2390 ₽/м²
+        </div>
+      </a>
+    </div>
+
   </div>
 </section>
-			<section class="sect bg--gray">
+			<section class="sect bg--gray overflow-hidden">
   <div class="container">
 
-    <div class="sectHead">
+    <div class="sectHead d-sm-flex justify-content-sm-between">
       <h2 class="h2 uk-text-center">
         Наши работы
       </h2>
+
+      <img class="tap-icon d-sm-block d-none" src="img/icons/tap.svg" alt="icon">
+
     </div>
 
-    <ul class="uk-subnav uk-subnav-pill uk-flex uk-flex-center text-tabs-nav uk-margin-medium-bottom"
+    <ul
+      class="uk-subnav uk-subnav-pill uk-flex uk-flex-center text-tabs-nav mb-50 mb-lg-25 uk-margin-remove-left uk-margin-remove-right"
       uk-switcher="connect: .portfolio-tabs">
       <li><a href="#">Все проекты</a></li>
       <li><a href="#">Ограждения</a></li>
@@ -623,331 +971,488 @@
             <div class="swiper-slide portfolioSlide swiper-slide-lg">
               <div class="portfolioSlideBottom">
 
-                <a href="#" class="portfolioCardLg" style="background-image: url('img/admin/portfolio/image-1.jpg');">
+                <div class="portfolioCardLg" style="background-image: url('img/admin/portfolio/image-1.jpg');">
                   <div class="portfolioCardContent">
-                    <div class="portfolioCardTitle">Терраса без кровли, пос. Брайт Парк</div>
-                    <div class="portfolioCardMatherials">
+                    <a href="#" class="portfolioCardTitle">Терраса без кровли, пос. Брайт Парк</a>
+                    <div class="portfolioCardMatherials uk-button">
                       <img src="img/icons/matherials.svg" alt="icon">
                       Используемые материалы
                     </div>
+                    <div class="matherialBlock matherialBlock--lg" uk-drop="mode: click; pos: top-left;">
+                      <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                        <img src="img/admin/cat/image-1.png" alt="image" class="matherialBlockItemImg">
+                        <div class="uk-flex uk-flex-column gap-10 w-100">
+                          <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                            (10*140*2000)</span>
+                          <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                            <span>от 2 349 ₽/м2</span>
+                            <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                          </div>
+                        </div>
+                      </a>
+                      <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                        <img src="img/admin/cat/image-4.png" alt="image" class="matherialBlockItemImg">
+                        <div class="uk-flex uk-flex-column gap-10 w-100">
+                          <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                            (10*140*2000)</span>
+                          <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                            <span>от 12 349 ₽/м2</span>
+                            <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                          </div>
+                        </div>
+                      </a>
+                    </div>
                   </div>
-                  <div class="stocksCardArrow round-btn round-btn--white">
+                  <a href="#" class="stocksCardArrow round-btn round-btn--white">
                     <img src="img/icons/arrow-btn.svg" alt="icon">
-                  </div>
-                </a>
+                  </a>
+                </div>
 
               </div>
 
             </div>
 
             <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
+              <div class="portfolioCard">
+                <a class="portfolioCardImageW" href="#">
+                  <img src="img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
+                </a>
+
+                <a href="#" class="portfolioCardTitle">
+                  Вертикальный глухой забор из ДПК, пос. Ковалинский
+                </a>
+                <div class="portfolioCardMatherials uk-button">
                   <img src="img/icons/matherials.svg" alt="icon">
                   Используемые материалы
                 </div>
-                <button class="button button--brown-light px-20 rounded-10">
+                <div class="matherialBlock" uk-drop="mode: click; pos: top-left;">
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="img/admin/cat/image-1.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 2 349 ₽/м2</span>
+                        <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="img/admin/cat/image-4.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 12 349 ₽/м2</span>
+                        <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <a href="#" class="button button--brown-light px-20 rounded-10">
                   Подробнее
                   <img src="img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
+                </a>
+              </div>
             </div>
 
             <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
+              <div class="portfolioCard">
+                <a class="portfolioCardImageW" href="#">
+                  <img src="img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
+                </a>
+
+                <a href="#" class="portfolioCardTitle">
+                  Вертикальный глухой забор из ДПК, пос. Ковалинский Вертикальный глухой забор из ДПК, пос. Ковалинский
+                </a>
+                <div class="portfolioCardMatherials uk-button">
                   <img src="img/icons/matherials.svg" alt="icon">
                   Используемые материалы
                 </div>
-                <button class="button button--brown-light px-20 rounded-10">
+                <div class="matherialBlock" uk-drop="mode: click; pos: top-left;">
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="img/admin/cat/image-4.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 12 349 ₽/м2</span>
+                        <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="img/admin/cat/image-1.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 2 349 ₽/м2</span>
+                        <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <a href="#" class="button button--brown-light px-20 rounded-10">
                   Подробнее
                   <img src="img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
+                </a>
+              </div>
             </div>
 
             <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
+              <div class="portfolioCard">
+                <a class="portfolioCardImageW" href="#">
+                  <img src="img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
+                </a>
+
+                <a href="#" class="portfolioCardTitle">
+                  Вертикальный глухой забор из ДПК, пос. Ковалинский Вертикальный глухой забор из ДПК, пос. Ковалинский
+                </a>
+                <div class="portfolioCardMatherials uk-button">
                   <img src="img/icons/matherials.svg" alt="icon">
                   Используемые материалы
                 </div>
-                <button class="button button--brown-light px-20 rounded-10">
+                <div class="matherialBlock" uk-drop="mode: click; pos: top-left;">
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="img/admin/cat/image-4.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 12 349 ₽/м2</span>
+                        <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="img/admin/cat/image-1.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 2 349 ₽/м2</span>
+                        <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <a href="#" class="button button--brown-light px-20 rounded-10">
                   Подробнее
                   <img src="img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
+                </a>
+              </div>
             </div>
 
             <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
-                  <img src="img/icons/matherials.svg" alt="icon">
-                  Используемые материалы
-                </div>
-                <button class="button button--brown-light px-20 rounded-10">
-                  Подробнее
-                  <img src="img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
-            </div>
+              <div class="portfolioCard">
+                <a class="portfolioCardImageW" href="#">
+                  <img src="img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
+                </a>
 
-            <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
+                <a href="#" class="portfolioCardTitle">
+                  Вертикальный глухой забор из ДПК, пос. Ковалинский
+                </a>
+                <div class="portfolioCardMatherials uk-button">
                   <img src="img/icons/matherials.svg" alt="icon">
                   Используемые материалы
                 </div>
-                <button class="button button--brown-light px-20 rounded-10">
+                <div class="matherialBlock" uk-drop="mode: click; pos: top-left;">
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="img/admin/cat/image-1.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 2 349 ₽/м2</span>
+                        <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="img/admin/cat/image-4.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 12 349 ₽/м2</span>
+                        <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <a href="#" class="button button--brown-light px-20 rounded-10">
                   Подробнее
                   <img src="img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
-            </div>
-
-            <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
-                  <img src="img/icons/matherials.svg" alt="icon">
-                  Используемые материалы
-                </div>
-                <button class="button button--brown-light px-20 rounded-10">
-                  Подробнее
-                  <img src="img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
-            </div>
-
-            <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
-                  <img src="img/icons/matherials.svg" alt="icon">
-                  Используемые материалы
-                </div>
-                <button class="button button--brown-light px-20 rounded-10">
-                  Подробнее
-                  <img src="img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
-            </div>
-
-            <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
-                  <img src="img/icons/matherials.svg" alt="icon">
-                  Используемые материалы
-                </div>
-                <button class="button button--brown-light px-20 rounded-10">
-                  Подробнее
-                  <img src="img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
+                </a>
+              </div>
             </div>
 
           </div>
-          <div class="navArrowW uk-margin-top">
-            <button class="navArrow navArrow--black navArrowPrev rounded-10">
-              <svg style="width: 7px; height: 13px;">
-                <use xlink:href="img/icons/icons.svg#slider-prev"></use>
-              </svg>
-            </button>
-            <div class="swiper-pagination"></div>
-            <button class="navArrow navArrow--black navArrowNext rounded-10">
-              <svg style="width: 7px; height: 13px;">
-                <use xlink:href="img/icons/icons.svg#slider-next"></use>
-              </svg>
-            </button>
+          <div class="swiper-pagination"></div>
+          <div class="uk-flex uk-margin-top">
+            <div class="navArrowW d-lg-none">
+              <button class="navArrow navArrow--black navArrowPrev rounded-10">
+                <svg style="width: 7px; height: 13px;">
+                  <use xlink:href="img/icons/icons.svg#slider-prev"></use>
+                </svg>
+              </button>
+
+              <button class="navArrow navArrow--black navArrowNext rounded-10">
+                <svg style="width: 7px; height: 13px;">
+                  <use xlink:href="img/icons/icons.svg#slider-next"></use>
+                </svg>
+              </button>
+            </div>
+
+            <a href="#" class="button button--brown rounded-10 portfolioBtnAll" type="button">
+              Смотреть все проекты
+            </a>
           </div>
+
         </div>
 
       </div>
       <div class="sliderW">
 
         <div class="swiper portfolioSlider">
-          <div class="swiper-wrapper">       
+          <div class="swiper-wrapper">
 
             <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
+              <div class="portfolioCard">
+                <a class="portfolioCardImageW" href="#">
+                  <img src="img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
+                </a>
+
+                <a href="#" class="portfolioCardTitle">
+                  Вертикальный глухой забор из ДПК, пос. Ковалинский
+                </a>
+                <div class="portfolioCardMatherials uk-button">
                   <img src="img/icons/matherials.svg" alt="icon">
                   Используемые материалы
                 </div>
-                <button class="button button--brown-light px-20 rounded-10">
+                <div class="matherialBlock" uk-drop="mode: click; pos: top-left;">
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="img/admin/cat/image-1.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 2 349 ₽/м2</span>
+                        <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="img/admin/cat/image-4.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 12 349 ₽/м2</span>
+                        <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <a href="#" class="button button--brown-light px-20 rounded-10">
                   Подробнее
                   <img src="img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
+                </a>
+              </div>
             </div>
 
             <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
+              <div class="portfolioCard">
+                <a class="portfolioCardImageW" href="#">
+                  <img src="img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
+                </a>
+
+                <a href="#" class="portfolioCardTitle">
+                  Вертикальный глухой забор из ДПК, пос. Ковалинский Вертикальный глухой забор из ДПК, пос. Ковалинский
+                </a>
+                <div class="portfolioCardMatherials uk-button">
                   <img src="img/icons/matherials.svg" alt="icon">
                   Используемые материалы
                 </div>
-                <button class="button button--brown-light px-20 rounded-10">
+                <div class="matherialBlock" uk-drop="mode: click; pos: top-left;">
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="img/admin/cat/image-4.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 12 349 ₽/м2</span>
+                        <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="img/admin/cat/image-1.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 2 349 ₽/м2</span>
+                        <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <a href="#" class="button button--brown-light px-20 rounded-10">
                   Подробнее
                   <img src="img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
+                </a>
+              </div>
             </div>
 
             <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
+              <div class="portfolioCard">
+                <a class="portfolioCardImageW" href="#">
+                  <img src="img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
+                </a>
+
+                <a href="#" class="portfolioCardTitle">
+                  Вертикальный глухой забор из ДПК, пос. Ковалинский Вертикальный глухой забор из ДПК, пос. Ковалинский
+                </a>
+                <div class="portfolioCardMatherials uk-button">
                   <img src="img/icons/matherials.svg" alt="icon">
                   Используемые материалы
                 </div>
-                <button class="button button--brown-light px-20 rounded-10">
+                <div class="matherialBlock" uk-drop="mode: click; pos: top-left;">
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="img/admin/cat/image-4.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 12 349 ₽/м2</span>
+                        <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="img/admin/cat/image-1.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 2 349 ₽/м2</span>
+                        <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <a href="#" class="button button--brown-light px-20 rounded-10">
                   Подробнее
                   <img src="img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
+                </a>
+              </div>
             </div>
 
             <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
+              <div class="portfolioCard">
+                <a class="portfolioCardImageW" href="#">
+                  <img src="img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
+                </a>
+
+                <a href="#" class="portfolioCardTitle">
+                  Вертикальный глухой забор из ДПК, пос. Ковалинский
+                </a>
+                <div class="portfolioCardMatherials uk-button">
                   <img src="img/icons/matherials.svg" alt="icon">
                   Используемые материалы
                 </div>
-                <button class="button button--brown-light px-20 rounded-10">
+                <div class="matherialBlock" uk-drop="mode: click; pos: top-left;">
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="img/admin/cat/image-1.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 2 349 ₽/м2</span>
+                        <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="img/admin/cat/image-4.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 12 349 ₽/м2</span>
+                        <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <a href="#" class="button button--brown-light px-20 rounded-10">
                   Подробнее
                   <img src="img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
+                </a>
+              </div>
             </div>
 
             <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
-                  <img src="img/icons/matherials.svg" alt="icon">
-                  Используемые материалы
-                </div>
-                <button class="button button--brown-light px-20 rounded-10">
-                  Подробнее
-                  <img src="img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
-            </div>
+              <div class="portfolioCard">
+                <a class="portfolioCardImageW" href="#">
+                  <img src="img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
+                </a>
 
-            <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
+                <a href="#" class="portfolioCardTitle">
+                  Вертикальный глухой забор из ДПК, пос. Ковалинский Вертикальный глухой забор из ДПК, пос. Ковалинский
+                </a>
+                <div class="portfolioCardMatherials uk-button">
                   <img src="img/icons/matherials.svg" alt="icon">
                   Используемые материалы
                 </div>
-                <button class="button button--brown-light px-20 rounded-10">
+                <div class="matherialBlock" uk-drop="mode: click; pos: top-left;">
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="img/admin/cat/image-4.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 12 349 ₽/м2</span>
+                        <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="img/admin/cat/image-1.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 2 349 ₽/м2</span>
+                        <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <a href="#" class="button button--brown-light px-20 rounded-10">
                   Подробнее
                   <img src="img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
-            </div>
-
-            <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
-                  <img src="img/icons/matherials.svg" alt="icon">
-                  Используемые материалы
-                </div>
-                <button class="button button--brown-light px-20 rounded-10">
-                  Подробнее
-                  <img src="img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
-            </div>
-
-            <div class="swiper-slide portfolioSlide">
-              <a href="#" class="portfolioCard">
-                <img src="img/admin/portfolio/image-3.jpg" alt="image" class="portfolioCardImage">
-                <div class="portfolioCardTitle">
-                  Вертикальный глухой забор из ДПК, пос. Ковалинский пос. Ковалинский
-                </div>
-                <div class="portfolioCardMatherials">
-                  <img src="img/icons/matherials.svg" alt="icon">
-                  Используемые материалы
-                </div>
-                <button class="button button--brown-light px-20 rounded-10">
-                  Подробнее
-                  <img src="img/icons/arrow-btn.svg" alt="icon">
-                </button>
-              </a>
+                </a>
+              </div>
             </div>
 
           </div>
-          <div class="navArrowW uk-margin-top">
+          <div class="navArrowW uk-margin-top d-lg-none">
             <button class="navArrow navArrow--black navArrowPrev rounded-10">
               <svg style="width: 7px; height: 13px;">
                 <use xlink:href="img/icons/icons.svg#slider-prev"></use>
               </svg>
             </button>
-            <div class="swiper-pagination"></div>
+
             <button class="navArrow navArrow--black navArrowNext rounded-10">
               <svg style="width: 7px; height: 13px;">
                 <use xlink:href="img/icons/icons.svg#slider-next"></use>
               </svg>
             </button>
           </div>
+          <div class="swiper-pagination"></div>
         </div>
 
       </div>
@@ -961,9 +1466,41 @@
       <div>Bazinga!</div>
     </div>
 
+
+
   </div>
 </section>
-			<section class="sect">
+			<section class="sect catalog-mess">
+  <div class="container">
+
+    <div class="sectHead">
+      <h2 class="h2">Получите <span>каталог</span> в мессенджере</h2>
+    </div>
+
+    <div class="uk-flex uk-flex-middle gap-3">
+      <div class="fw-light fz-14 color-gray">
+        Напишите нам в Max или Telegram и получите каталог нашей продукции
+      </div>
+      <div class="socials">
+        <ul class="uk-flex uk-flex-middle gap-10">
+          <li>
+            <a href="#" target="_blank" rel="nofollow">
+              <img src="img/admin/socials/image-1.svg" alt="image">
+            </a>
+          </li>
+          <li>
+            <a href="#" target="_blank" rel="nofollow">
+              <img src="img/admin/socials/image-2.svg" alt="image">
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <img src="img/admin/catalog-mess/book.png" alt="image" class="catalog-mess-image">
+
+  </div>
+</section>
+			<section class="sect projects-map">
   <div class="container">
 
     <div class="sectHead">
@@ -974,7 +1511,7 @@
 
   </div>
 </section>
-			<section class="sect advMain">
+			<section class="sect advMain pt-0">
   <div class="container">
     <div class="advMainW">
       <div class="advMainImg">
@@ -983,10 +1520,11 @@
 
       <div class="advMainContent">
 
-        <div class="sectHead">
+        <div class="sectHead d-sm-flex gap-3 align-items-sm-end justify-content-sm-between">
           <h2 class="h2">
             Преимущества террасных досок ДПК
           </h2>
+          <img class="tap-icon d-sm-block d-none" src="img/icons/tap.svg" alt="icon">
         </div>
 
         <div class="advMainSliderW">
@@ -1057,7 +1595,7 @@
     </div>
   </div>
 </section>
-			<section class="sect order">
+			<section class="sect order pt-0">
   <div class="orderT">
     <div class="container">
       <div class="orderTW">
@@ -1073,7 +1611,6 @@
           </div>
         </div>
         <img class="orderImage" src="img/admin/order/image-1.jpg" alt="image">
-
       </div>
     </div>
   </div>
@@ -1164,7 +1701,7 @@
 
         </div>
 
-        <a href="#" class="text-link uk-margin-auto-top">
+        <a href="#" class="text-link uk-margin-auto-top fz-lg-14">
           Подробнее о нас
           <img src="img/icons/arrow-btn-gold.svg" alt="icon">
         </a>
@@ -1191,6 +1728,7 @@
             </div>
 
           </div>
+          <div class="swiper-pagination"></div>
         </div>
         <div class="aboutThumbSliderW">
           <button class="navArrow navArrowPrev">
@@ -1219,7 +1757,6 @@
             <img src="img/icons/slider-next.svg" alt="icon">
           </button>
         </div>
-
       </div>
 
     </div>
@@ -1287,7 +1824,7 @@
 
   </div>
 </section>
-			<section class="sect bg--gray">
+			<section class="sect bg--gray d-lg-none">
   <div class="container">
 
     <div class="uk-flex uk-flex-between uk-flex-center sectHead">
@@ -1356,6 +1893,211 @@
 
   </div>
 </section>
+			<section class="sect sliderW reviews">
+  <div class="container">
+
+    <div class="uk-flex uk-flex-between uk-flex-middle sectHead">
+
+      <div class="uk-margin-remove-bottom">
+        <h2 class="h2">
+          Отзывы о нас
+        </h2>
+      </div>
+
+      <div class="uk-flex gap-5">
+        <ul class="uk-subnav uk-subnav-pill brown-transp-tabs-nav" uk-switcher="connect: .reviews-tabs">
+          <li><a href="#">Отзывы</a></li>
+          <li><a class="reviewsNavLink" href="#">Видеотзывы</a></li>
+        </ul>
+        <div class="navArrowW">
+          <button class="navArrow navArrow--black navArrowPrev rounded-10">
+            <svg style="width: 7px; height: 13px;">
+              <use xlink:href="img/icons/icons.svg#slider-prev"></use>
+            </svg>
+          </button>
+          <div class="swiper-pagination"></div>
+          <button class="navArrow navArrow--black navArrowNext rounded-10">
+            <svg style="width: 7px; height: 13px;">
+              <use xlink:href="img/icons/icons.svg#slider-next"></use>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="uk-switcher reviews-tabs uk-margin">
+      <div class="reviewsIframeWrap">
+        Здесь подтянутся отзывы
+      </div>
+      <div class="reviewsVideoWrap">
+
+        <div class="swiper reviewsVideoSlider">
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="reviewsVideoItem">
+                <a href="img/video.mp4" class="reviewsVideoItemImage" data-fancybox>
+                  <img src="img/admin/reviews/image-1.jpg" alt="image">
+                  <div class="reviewsVideoItemPlay">
+                    <img src="img/icons/play-black.svg" alt="icon">
+                  </div>
+                </a>
+                <div class="reviewsVideoItemTitle fz-24 fz-xxl-18">Вертикальный глухой забор из ДПК, пос. Ковалинский</div>
+                <span class="fw-light color-gray-75 fz-lg-14">17.12.2026</span>
+
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="reviewsVideoItem">
+                <a href="img/video.mp4" class="reviewsVideoItemImage" data-fancybox>
+                  <img src="img/admin/reviews/image-2.jpg" alt="image">
+                  <div class="reviewsVideoItemPlay">
+                    <img src="img/icons/play-black.svg" alt="icon">
+                  </div>
+                </a>
+                <div class="reviewsVideoItemTitle fz-24 fz-xxl-18">Вертикальный глухой забор из ДПК, пос. Ковалинский Ковалинский
+                </div>
+                <span class="fw-light color-gray-75 fz-lg-14">17.12.2026</span>
+
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="reviewsVideoItem">
+                <a href="img/video.mp4" class="reviewsVideoItemImage" data-fancybox>
+                  <img src="img/admin/reviews/image-3.jpg" alt="image">
+                  <div class="reviewsVideoItemPlay">
+                    <img src="img/icons/play-black.svg" alt="icon">
+                  </div>
+                </a>
+                <div class="reviewsVideoItemTitle fz-24 fz-xxl-18">Вертикальный глухой забор из ДПК, пос. Ковалинский Ковалинский
+                </div>
+                <span class="fw-light color-gray-75 fz-lg-14">17.12.2026</span>
+
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="reviewsVideoItem">
+                <a href="img/video.mp4" class="reviewsVideoItemImage" data-fancybox>
+                  <img src="img/admin/reviews/image-4.jpg" alt="image">
+                  <div class="reviewsVideoItemPlay">
+                    <img src="img/icons/play-black.svg" alt="icon">
+                  </div>
+                </a>
+                <div class="reviewsVideoItemTitle fz-24 fz-xxl-18">Вертикальный глухой забор из ДПК, пос. Ковалинский Ковалинский
+                </div>
+                <span class="fw-light color-gray-75 fz-lg-14">17.12.2026</span>
+
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="reviewsVideoItem">
+                <a href="img/video.mp4" class="reviewsVideoItemImage" data-fancybox>
+                  <img src="img/admin/reviews/image-1.jpg" alt="image">
+                  <div class="reviewsVideoItemPlay">
+                    <img src="img/icons/play-black.svg" alt="icon">
+                  </div>
+                </a>
+                <div class="reviewsVideoItemTitle fz-24 fz-xxl-18">Вертикальный глухой забор из ДПК, пос. Ковалинский</div>
+                <span class="fw-light color-gray-75 fz-lg-14">17.12.2026</span>
+
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="reviewsVideoItem">
+                <a href="img/video.mp4" class="reviewsVideoItemImage" data-fancybox>
+                  <img src="img/admin/reviews/image-2.jpg" alt="image">
+                  <div class="reviewsVideoItemPlay">
+                    <img src="img/icons/play-black.svg" alt="icon">
+                  </div>
+                </a>
+                <div class="reviewsVideoItemTitle fz-24 fz-xxl-18">Вертикальный глухой забор из ДПК, пос. Ковалинский Ковалинский
+                </div>
+                <span class="fw-light color-gray-75 fz-lg-14">17.12.2026</span>
+
+              </div>
+            </div>
+
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+			<section class="sect contacts">
+  <div class="container">
+    <div class="uk-grid-medium uk-grid-1600-none" uk-grid>
+
+      <div class="contactsContent uk-width-1-3">
+        <h2 class="h2">
+          Наши контакты
+        </h2>
+        <div class="max-w-350 mb-35 mx-lg-auto">
+          <div class="mb-4">
+            <div class="fw-light color-gray-75 mb-3 mb-3-lg-2 text-lg-center">
+              Связаться
+            </div>
+            <a href="tel:+78432121854" class="fz-24 fz-24-lg-20 color-black mx-lg-auto d-lg-block text-lg-center">+7 (843) 212-18-54</a>
+          </div>
+          <div class="socials socials--transparent-brown mb-4">
+            <div class="fw-light color-gray-75 mb-3 mb-3-lg-2 text-lg-center">
+              Написать нам в мессенджерах
+            </div>
+            <ul class="uk-flex justify-content-lg-center gap-12">
+              <li>
+                <a href="#" target="_blank" rel="nofollow">
+                  <img src="img/admin/socials/tg.svg" alt="logo">
+                </a>
+              </li>
+              <li>
+                <a href="#" target="_blank" rel="nofollow">
+                  <img src="img/admin/socials/max.svg" alt="logo">
+                </a>
+              </li>
+              <li>
+                <a href="#" target="_blank" rel="nofollow">
+                  <img src="img/admin/socials/vk.svg" alt="logo">
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="mb-4">
+            <div class="fw-light color-gray-75 mb-3 mb-3-lg-2 text-lg-center">
+              Адрес
+            </div>
+            <div class="fz-24 fz-24-lg-20 mb-3 mb-3-lg-2 text-lg-center">г. Казань, ул. Мансура Хасанова, д. 15</div>
+            <div class="fw-light color-gray-dark-75 text-lg-center fz-lg-14">
+              Пн-Пт с 9:00 до 18:00, Сб с 9:00 до 17:00
+            </div>
+          </div>
+        </div>
+
+        <div class="uk-flex uk-flex-middle gap-32 flex-xl-column align-items-lg-center">
+          <a href="#" class="button button--brown rounded-10 px-20 mx-lg-auto">Проложить маршрут</a>
+          <a class="uk-flex uk-flex-middle gap-3 contactsPlayBtn" href="img/video.mp4"
+            data-poster="img/admin/intro/image-1.jpg" data-fancybox>
+            <img src="img/icons/play-black.svg" alt="icon">
+            <span>Как проехать</span>
+          </a>
+        </div>
+
+      </div>
+      <div class="mapW uk-width-2-3 mapW">
+        <div class="map s-contacts__map" data-icon="img/icons/placemark.svg"
+          data-center="[44.054931074607396,42.909915999999974]" data-zoom="16"></div>
+      </div>
+    </div>
+  </div>
+</section>
 		</main>
 		<!-- Footer -->
 <footer class="footer" id="footer">
@@ -1391,11 +2133,11 @@
         </nav>
       </div>
       <div class="footerContacts">
-        <span class="fw-light color-gray-75">Для заказов и консультаций</span>
-        <a href="tel:+78432121854" class="footerPhone">+7 (843) 212-18-54</a>
-        <div class="uk-flex">
-          <div class="socials">
-            <ul>
+        <div class="fw-light color-gray-75 mb-3 text-end text-lg-center fz-lg-14">Для заказов и консультаций</div>
+        <a href="tel:+78432121854" class="footerPhone uk-margin-bottom">+7 (843) 212-18-54</a>
+        <div class="uk-flex gap-12 justify-content-start justify-content-lg-center uk-margin-bottom ">
+          <div class="socials socials--transparent-brown">
+            <ul class="uk-flex gap-12">
               <li>
                 <a href="#" target="_blank" rel="nofollow">
                   <img src="img/admin/socials/tg.svg" alt="logo">
@@ -1415,6 +2157,33 @@
           </div>
           <button class="button button--brown rounded-10 px-20">Заказать расчет</button>
         </div>
+        <div class="mb-2 text-end text-lg-center footerAddress">г. Казань, ул. Мансура Хасанова, д. 15</div>
+        <div class="fw-light color-gray-75 text-end text-lg-center fz-lg-14">Пн-Пт с 9:00 до 18:00, Сб с 9:00 до 17:00</div>
+      </div>
+    </div>
+    <div class="footerB uk-flex uk-flex-between">
+      <nav class="footerBNav">
+        <ul>
+          <li>
+            <a href="#">О компании</a>
+          </li>
+          <li>
+            <a href="#">Отзывы о нас</a>
+          </li>
+          <li>
+            <a href="#">Сотрудничество</a>
+          </li>
+          <li>
+            <a href="#">Портфолио</a>
+          </li>
+          <li>
+            <a href="#">Контакты</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="uk-flex gap-60 gap-xl-30 uk-flex-wrap uk-flex-center">
+        <span class="fw-light color-gray-75 fz-lg-14">© Терраса № 1, 2026.</span>
+        <a class="fw-light color-gray-75 fz-lg-14" href="#">Правовые документы</a>
       </div>
     </div>
   </div>
@@ -1424,7 +2193,9 @@
 <div class="modal" id="modalOrder">
 
   <div class="modalHead">
-    <h2 class="h2">Оставьте заявку</h2>
+    <div class="sectHead">
+      <h2 class="h2">Оставьте заявку</h2>
+    </div>
     <button data-fancybox-close class="f-button is-close-btn" title="Close"><svg xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 24 24" tabindex="-1">
         <path d="M20 20L4 4m16 0L4 20"></path>
@@ -1433,28 +2204,94 @@
   </div>
 
   <div class="modalContent">
-    <p class="modalDescr">
-      Оставьте заявку на бесплатную консультацию и наши специалисты ответят на все Ваши вопросы
-    </p>
     <div class="modalForm">
       <div class="inputW">
-        <input type="text" class="formInput" placeholder="Как вас зовут?">
+        <input type="text" class="formInput bg--gray h-55" placeholder="Ваше имя">
       </div>
       <div class="inputW">
-        <input type="tel" class="formInput" placeholder="+7 (___) ___-__-__" inputmode="text">
+        <input type="tel" class="formInput bg--gray h-55" placeholder="+7 (___) ___-__-__" inputmode="text">
       </div>
-      <button class="button button--blue formBtn">
-        Отправить заявку
+      <button class="button button--brown w-100 rounded-10 formBtn">
+        Отправить
       </button>
       <div class="agreement">
-        <p>
-          Нажимая кнопку выше, вы даёте согласие на обработку своих персональных данных.
-        </p>
+        <input type="checkbox" id="modalOrderAgree">
+        <label for="modalOrderAgree">
+          <div class="rect"></div>
+          <div class="agreementText">
+            Я даю согласие на обработку персональных данных
+          </div>
+        </label>
       </div>
     </div>
   </div>
 </div>
 
+<!-- connect -->
+<div class="modal" id="modalConnect">
+
+
+  <button data-fancybox-close class="f-button is-close-btn" title="Close"><svg xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24" tabindex="-1">
+      <path d="M20 20L4 4m16 0L4 20"></path>
+    </svg>
+  </button>
+
+  <div class="modalWrap">
+
+    <div class="uk-flex gap-100">
+      <div class="modalContent">
+        <h2 class="modalTitle">
+          Сотрудничество с дизайнерами
+        </h2>
+        <div class="fz-18 uk-text-uppercase color-yellow fw-light mb-30">
+          Выгодные условия
+        </div>
+        <div class="content fw-light">
+          <p>
+            Приглашаем дизайнеров интерьеров и ландшафтного дизайна к сотрудничеству.
+          </p>
+          <p>
+            Наша компания, специализирующаяся на террасных досках, предлагает вам специальную программу скидок и
+            возможность заказа монтажных работ. По запросу мы также предоставим образцы террасных досок и все
+            необходимые комплектующие для вашего проекта. Приглашаем к сотрудничеству и ждем ваших заказов!
+          </p>
+          <p>
+            Присоединяйтесь к нашему сообществу творческих партнеров и воплотите ваши самые смелые идеи в жизнь с
+            помощью наших террасных досок. С нами вы получите не только высококачественные материалы, но и надежного
+            партнера, готового поддержать вас на каждом этапе проекта.
+            Приглашаем к сотрудничеству и ждем заказов!
+          </p>
+        </div>
+      </div>
+      <div class="modalImage">
+        <img src="img/admin/modal/image-1.jpg" alt="image">
+      </div>
+    </div>
+
+    <div class="modalForm">
+      <h3 class="h2 mb-4 color-white modalTitle">
+        Оставить заявку
+      </h3>
+      <div class="inputW">
+        <input type="tel" class="formInput bg--gray h-55" placeholder="+7 (___) ___-__-__" inputmode="text">
+      </div>
+      <button class="button button--brown w-100 rounded-10 formBtn">
+        Отправить
+      </button>
+      <div class="agreement">
+        <input type="checkbox" id="modalConnectAgree">
+        <label for="modalConnectAgree">
+          <div class="rect"></div>
+          <div class="agreementText">
+            Я даю согласие на обработку персональных данных
+          </div>
+        </label>
+      </div>
+    </div>
+  </div>
+
+</div>
 	</div>
 
 	<script src="js/app.min.js"></script>

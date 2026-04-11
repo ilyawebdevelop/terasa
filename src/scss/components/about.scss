@@ -4,6 +4,10 @@
   .h2 {
     margin-bottom: 25px;
     color: #fff;
+
+    @media(max-width: 991px) {
+      text-align: center;
+    }
   }
 
   &Descr {
@@ -13,42 +17,74 @@
     padding-bottom: 50px;
     border-bottom: 2px solid #2f2f2f;
     margin-bottom: 50px;
+
+    @media(max-width: 991px) {
+      padding-bottom: 25px;
+      margin-bottom: 25px;
+      font-size: 14px;
+      line-height: 24px;
+    }
   }
 
   &W {
     column-gap: 90px;
+
+    @media(max-width: 1400px) {
+      column-gap: 40px;
+    }
+
+    @media(max-width: 1199px) {
+      flex-direction: column;
+    }
   }
 
   &Content {
     width: 530px;
     flex-shrink: 0;
+
+    @media(max-width: 1199px) {
+      width: 100%;
+      margin-bottom: 50px;
+    }
   }
 
   &Adv {
     grid-column: 6 span;
 
     &Grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      column-gap: 40px;
+      row-gap: 40px;
       padding-bottom: 50px;
       margin-bottom: 50px;
       border-bottom: 2px solid #2f2f2f;
+
+      @media(max-width: 991px) {
+        padding-bottom: 25px;
+        margin-bottom: 25px;
+        row-gap: 20px;
+        column-gap: 20px;
+      }
     }
 
     &Title {
       margin-bottom: 4px;
       font-size: 36px;
       color: #d1ba94;
+
+      @media(max-width: 991px) {
+        font-size: 22px;
+      }
     }
 
     &Text {
       font-weight: 300;
       color: #fff;
-    }
 
-    &Grid {
-      display: grid;
-      grid-template-columns: repeat(12, 1fr);
-      column-gap: 50px;
-      row-gap: 50px;
+      @media(max-width: 991px) {
+        font-size: 14px;
+      }
     }
   }
 
@@ -67,19 +103,43 @@
         height: 100%;
         left: 0;
         top: 0;
-        background: linear-gradient(179deg,rgba(255, 255, 255, 0) 0%, rgba(0, 0, 0, 0.68) 100%);
+        background: linear-gradient(179deg, rgba(255, 255, 255, 0) 0%, rgba(0, 0, 0, 0.68) 100%);
+        border-radius: 16px;
       }
+
       img {
         width: 100%;
         height: 540px;
         object-fit: cover;
         border-radius: 16px;
+        @media(max-width: 767px){
+          height: 400px;
+        }
+        @media(max-width: 575px){
+          height: 60vw;
+        }
       }
     }
 
     &W {
       position: relative;
       width: calc(100% - 620px);
+      height: fit-content;
+
+      @media(max-width: 1400px) {
+        width: calc(100% - 570px);
+      }
+
+      @media(max-width: 1199px) {
+        width: 100%;
+      }
+    }
+    .swiper-pagination {
+      display: none;
+      @media(max-width: 767px){
+        display: flex;
+        bottom: 15px;
+      }
     }
   }
 
@@ -89,6 +149,9 @@
   }
 
   &ThumbSlider {
+    @media(max-width: 767px) {
+      display: none;
+    }
 
     &W {
       position: absolute;
@@ -100,23 +163,108 @@
       align-items: center;
       column-gap: 70px;
       z-index: 1;
+
+      @media(max-width: 1400px) {
+        column-gap: 30px;
+      }
+
+      .navArrow {
+        @media(max-width: 767px) {
+          display: none;
+        }
+      }
     }
 
     .swiper-slide {
       border: 4px solid transparent;
       cursor: pointer;
       transition: border-color .2s linear;
+
       &:hover {
         border-color: #d1ba94;
       }
+
       &.swiper-slide-thumb-active {
         border-color: #d1ba94;
       }
+
       img {
         height: 80px;
         object-fit: cover;
         width: 100%;
+
+        @media(max-width: 1400px) {
+          height: 60px;
+        }
       }
+    }
+
+  }
+
+  &Img {
+    width: 100%;
+    height: 510px;
+    object-fit: cover;
+    border-radius: 16px;
+  }
+}
+
+.aboutWhy {
+  padding-top: 200px;
+
+  .sectHead {
+    width: 360px;
+    flex-shrink: 0;
+  }
+}
+
+.connectAboutGrid {
+  display: grid;
+  align-items: center;
+  grid-template-columns: repeat(12, 1fr);
+  column-gap: 24px;
+
+  .col {
+    grid-column: 6 span;
+  }
+
+  .content {
+    margin-bottom: 30px;
+  }
+}
+
+.conntectAboutContent {
+  max-width: 450px;
+  position: relative;
+}
+
+.connectAboutAdv {
+  width: 320px;
+  position: absolute;
+  left: calc(100% + 70px);
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+
+  &Item {
+    backdrop-filter: blur(25px);
+    box-shadow: 0 0 30px 0 rgba(0, 0, 0, 0.1);
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 12px;
+    padding: 30px;
+    display: flex;
+    column-gap: 30px;
+    align-items: center;
+
+    img {
+      width: 36px;
+      flex-shrink: 0;
+    }
+
+    span {
+      font-size: 20px;
     }
   }
 }

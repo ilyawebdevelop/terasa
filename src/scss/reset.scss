@@ -62,6 +62,9 @@ button, input, select, textarea {
   padding: 0;
   color: inherit;
 }
+canvas, img, svg, video {
+  object-fit: contain;
+}
 ul[class] {
   list-style: none;
 }
@@ -82,7 +85,7 @@ a {
     transition: fill .2s linear, stroke .2s linear;
   }
   &:hover {
-    // color: inherit;
+    color: inherit;
     opacity: 1;
     text-decoration: none;
     // color: #303030;

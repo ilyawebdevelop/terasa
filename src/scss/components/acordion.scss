@@ -1,0 +1,47 @@
+.uk-accordion-default .uk-accordion-icon {
+  svg {
+    display: none;
+  }
+}
+
+.uk-accordion-default .uk-open {
+  .uk-icon {
+    transform: rotate(180deg);
+  }
+}
+
+.uk-accordion-title {
+  padding: 25px;
+}
+
+.uk-accordion-default .uk-accordion-title:hover {
+  color: #000;
+}
+
+.uk-accordion-content {
+  padding-left: 25px;
+  padding-right: 25px;
+  padding-bottom: 25px;
+}
+
+.uk-accordion-default li {
+  background-color: #fafafa;
+  border-radius: 12px;
+  transition: background-color .2s linear;
+
+  &:hover {
+    background-color: #faf6ee;
+  }
+}
+
+.uk-accordion-default>:nth-child(n+2) {
+  margin-top: 10px;
+}
+
+.uk-accordion-default .uk-accordion-content {
+  margin-top: 0;
+  font-weight: 300;
+  font-size: 15px;
+  line-height: 150%;
+  color: #838383;
+}

@@ -1,0 +1,48 @@
+.catalog-mess {
+  background-color: #202020;
+  display: none;
+  padding-bottom: 150px;
+  position: relative;
+
+  @media(max-width: 991px) {
+    display: block;
+  }
+
+  .sectHead {
+    @media(max-width: 991px) {
+      text-align: center;
+    }
+  }
+
+  .h2 {
+    color: #fff;
+    line-height: normal;
+  }
+
+  .socials {
+    ul {
+      li {
+        a {
+          width: 40px;
+          height: 40px;
+        }
+      }
+    }
+  }
+}
+
+.catalog-mess-image {
+  position: absolute;
+
+  @media(max-width: 991px) {
+    width: 380px;
+    left: 0;
+    right: 0;
+    bottom: -90px;
+    margin: auto;
+  }
+  @media(max-width: 380px){
+    width: 320px;
+    bottom: -40px;
+  }
+}

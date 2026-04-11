@@ -1,5 +1,10 @@
 .order {
   padding-bottom: 40px;
+
+  &--pb {
+    padding-bottom: 80px;
+  }
+
   &T {
     background-color: #FAFAFA;
     position: relative;
@@ -9,17 +14,59 @@
       display: flex;
       column-gap: 50px;
       justify-content: space-between;
+
+      @media(max-width: 991px) {
+        flex-direction: column;
+      }
+
+      &--consult {
+        background: #fafafa;
+        border-radius: 16px;
+        padding: 80px;
+        position: relative;
+
+        .orderContent {
+          padding: 0;
+        }
+      }
+    }
+
+    .socials {
+      height: fit-content;
+      margin-bottom: 0;
+      margin-top: 16px;
+      margin-right: 200px;
     }
   }
 
   .h2 {
     font-size: 48px;
-    line-height: 118%;
+    line-height: 100%;
+
+    @media(max-width: 1400px) {
+      font-size: 40px;
+    }
+
+    @media(max-width: 991px) {
+      font-size: 28px;
+      line-height: normal;
+    }
   }
 
   .sectHead {
     margin-bottom: 30px;
     max-width: 560px;
+
+    @media(max-width: 991px) {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    &--lg {
+      max-width: 680px;
+    }
   }
 
   &Descr {
@@ -27,6 +74,18 @@
     font-size: 18px;
     color: #adadad;
     max-width: 390px;
+
+    @media(max-width: 991px) {
+      margin-bottom: 24px;
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    &--lg {
+      max-width: 475px;
+    }
   }
 
   &Image {
@@ -36,16 +95,46 @@
     position: relative;
     top: 75px;
     border-radius: 16px;
+
+    @media(max-width: 1199px) {
+      height: 350px;
+    }
+
+    @media(max-width: 991px) {
+      top: unset;
+    }
+
+    @media(max-width: 575px) {
+      height: 55vw;
+    }
+
+    &--absolute {
+      position: absolute;
+      top: unset;
+      bottom: 0;
+      width: 575px;
+      height: auto;
+      right: 130px;
+    }
   }
 
   &Content {
     padding-top: 75px;
     padding-bottom: 65px;
+
+    @media(max-width: 991px) {
+      padding-bottom: 0;
+      padding-top: 50px;
+    }
   }
 
   &B {
     position: relative;
     padding-top: 50px;
+
+    @media(max-width: 991px) {
+      padding-top: 25px;
+    }
 
     &Bg {
       position: absolute;
@@ -54,8 +143,18 @@
       margin: auto;
       top: 50%;
       transform: translateY(-50%);
+      @media(max-width: 575px){
+        transform: none;
+      }
+
+      &--cat {
+        width: 1080px;
+      }
     }
 
+    &--pt-sm {
+      padding-top: 35px;
+    }
   }
 
   .socials {
@@ -70,6 +169,10 @@
     padding: 20px;
     width: fit-content;
     margin-bottom: 65px;
+    @media(max-width: 991px){
+      margin-bottom: 25px;
+    }
+
     span {
       max-width: 150px;
     }
@@ -79,24 +182,53 @@
       column-gap: 15px;
     }
   }
+
   &Form {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
     column-gap: 20px;
     position: relative;
     z-index: 1;
+
+
     .inputW {
       grid-column: 6 span;
+
+      @media(max-width: 767px) {
+        grid-column: 12 span;
+        margin-bottom: 10px;
+      }
     }
+
     .agreement {
       grid-column: 12 span;
+      @media(max-width: 991px){
+        margin-top: 15px;
+      }
+    }
+
+    &--three-cols {
+      .inputW {
+        grid-column: 4 span;
+      }
     }
   }
 }
+
 .orderBImageBottom {
   position: absolute;
-  bottom: 0;
+  bottom: -41px;
   left: 0;
   right: 0;
   margin: auto;
+
+  @media(max-width: 1199px) {
+    display: none;
+  }
+}
+
+.orderBImageRight {
+  right: 0;
+  position: absolute;
+  bottom: 0;
 }

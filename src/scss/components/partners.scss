@@ -4,9 +4,32 @@
       display: flex;
       align-items: center;
       column-gap: 30px;
+
+      .navArrow {
+        @media(max-width: 991px) {
+          display: none;
+        }
+      }
     }
   }
+
   .swiper-pagination {
     display: none;
+    position: relative;
+    bottom: 0;
+    margin-top: 15px;
+
+    &-bullet {
+      background-color: #B1B1B1;
+      opacity: .5;
+      &-active {
+        background-color: #000;
+        opacity: 1;
+      }
+    }
+
+    @media(max-width: 991px) {
+      display: flex;
+    }
   }
 }

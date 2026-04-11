@@ -1,0 +1,139 @@
+<section class="sect sect--pt-50 bg--gray mt-lg-25">
+  <div class="container">
+
+    <div class="uk-flex uk-flex-between mb-4 filterBtnW">
+      <button class="button button--transparent-gray rounded-10 button-sm-42 shopFilterBtn">
+        Фильтры
+        <img src="@img/icons/filter.svg" alt="icon">
+      </button>
+      <a href="#" class="round-btn round-btn-sm-42 round-btn--white round-btn--transparent-brown">
+        <img src="@img/icons/sort.svg" alt="icon">
+      </a>
+    </div>
+
+    <div class="shopFilter hidden uk-margin-medium-bottom">
+      <div class="uk-flex uk-flex-between mb-4 shopFilterSmHead">
+        <h3>Фильтры</h3>
+        <button class="shopFilterClose" type="button">
+          <img src="@img/icons/close.svg" alt="icon">
+        </button>
+      </div>
+
+      <div class="uk-flex gap-2 uk-flex-wrap flex-lg-column uk-flex-between">
+        <div class="uk-flex gap-2 flex-lg-column">
+          <div class="inputW">
+            <button
+              class="button button--transparent-gray rounded-10 formSelect fw-light button-lg-w-100 justify-content-lg-start"
+              type="button">
+              Производитель
+              <span class="filter-count">1</span>
+            </button>
+            <div class="dropdown" uk-dropdown="mode: click">
+              <div class="checkbox-item">
+                <input id="proiz_1" type="checkbox">
+                <label for="proiz_1">
+                  Cm decking
+                  <div class="rect"></div>
+                </label>
+              </div>
+              <div class="checkbox-item">
+                <input id="proiz_2" type="checkbox">
+                <label for="proiz_2">
+                  Polivan
+                  <div class="rect"></div>
+                </label>
+              </div>
+            </div>
+          </div>
+          <div class="inputW">
+            <select name="color-select" id="color-select"
+              class="formSelect button button--transparent-gray rounded-10 w-lg-100">
+              <option value="1">Цвет</option>
+              <option value="2">Черный</option>
+              <option value="3">Белый</option>
+            </select>
+          </div>
+          <div class="inputW">
+            <button
+              class="button button--transparent-gray rounded-10 formSelect fw-light button-lg-w-100 justify-content-lg-start"
+              type="button">
+              Вид
+              <span class="filter-count">1</span>
+            </button>
+            <div class="dropdown" uk-dropdown="mode: click">
+              <div class="checkbox-item">
+                <input id="type_1" type="checkbox">
+                <label for="type_1">
+                  Длина
+                  <div class="rect"></div>
+                </label>
+              </div>
+              <div class="checkbox-item">
+                <input id="type_2" type="checkbox">
+                <label for="type_2">
+                  Площадь
+                  <div class="rect"></div>
+                </label>
+              </div>
+            </div>
+          </div>
+          <div class="inputW">
+            <select name="color-select" id="color-select"
+              class="formSelect button button--transparent-gray rounded-10 w-lg-100">
+              <option value="1">Длина</option>
+              <option value="2">10 м</option>
+              <option value="3">5 м</option>
+            </select>
+          </div>
+          <button class="button button--brown rounded-10 px-20 w-lg-100">
+            Применить
+          </button>
+          <button class="uk-flex uk-flex-middle button px-16 fw-light shopFilterResetBtn">
+            Очистить
+            <img src="@img/icons/close.svg" alt="icon">
+          </button>
+        </div>
+        <select name="sort" id="sort" class="formSelect button button--transparent-gray rounded-10 d-lg-none">
+          <option value="1">Популярные</option>
+          <option value="2">Сначала дешевые</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="shopGrid uk-margin-medium-bottom">
+      <div class="shopCol">
+        @@include('../shop/card-1.html',{})
+      </div>
+      <div class="shopCol">
+        @@include('../shop/card-2.html',{})
+      </div>
+      <div class="shopCol">
+        @@include('../shop/card-1.html',{})
+      </div>
+      <div class="shopCol">
+        @@include('../shop/card-1.html',{})
+      </div>
+      <div class="shopCol">
+        @@include('../shop/card-2.html',{})
+      </div>
+      <div class="shopCol">
+        @@include('../shop/card-1.html',{})
+      </div>
+      <div class="shopCol">
+        @@include('../shop/card-1.html',{})
+      </div>
+      <div class="shopCol">
+        @@include('../shop/card-2.html',{})
+      </div>
+      <div class="shopCol">
+        @@include('../shop/card-1.html',{})
+      </div>
+    </div>
+
+    <button class="button button--transparent-gray-bg-gray rounded-10 w-100">
+      Показать ещё
+      <img src="@img/icons/btn-arrow-down.svg" alt="icon">
+    </button>
+
+  </div>
+</section>

@@ -3,7 +3,9 @@
 <div class="modal" id="modalOrder">
 
   <div class="modalHead">
-    <h2 class="h2">Оставьте заявку</h2>
+    <div class="sectHead">
+      <h2 class="h2">Оставьте заявку</h2>
+    </div>
     <button data-fancybox-close class="f-button is-close-btn" title="Close"><svg xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 24 24" tabindex="-1">
         <path d="M20 20L4 4m16 0L4 20"></path>
@@ -12,24 +14,91 @@
   </div>
 
   <div class="modalContent">
-    <p class="modalDescr">
-      Оставьте заявку на бесплатную консультацию и наши специалисты ответят на все Ваши вопросы
-    </p>
     <div class="modalForm">
       <div class="inputW">
-        <input type="text" class="formInput" placeholder="Как вас зовут?">
+        <input type="text" class="formInput bg--gray h-55" placeholder="Ваше имя">
       </div>
       <div class="inputW">
-        <input type="tel" class="formInput" placeholder="+7 (___) ___-__-__" inputmode="text">
+        <input type="tel" class="formInput bg--gray h-55" placeholder="+7 (___) ___-__-__" inputmode="text">
       </div>
-      <button class="button button--blue formBtn">
-        Отправить заявку
+      <button class="button button--brown w-100 rounded-10 formBtn">
+        Отправить
       </button>
       <div class="agreement">
-        <p>
-          Нажимая кнопку выше, вы даёте согласие на обработку своих персональных данных.
-        </p>
+        <input type="checkbox" id="modalOrderAgree">
+        <label for="modalOrderAgree">
+          <div class="rect"></div>
+          <div class="agreementText">
+            Я даю согласие на обработку персональных данных
+          </div>
+        </label>
       </div>
     </div>
   </div>
+</div>
+
+<!-- connect -->
+<div class="modal" id="modalConnect">
+
+
+  <button data-fancybox-close class="f-button is-close-btn" title="Close"><svg xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24" tabindex="-1">
+      <path d="M20 20L4 4m16 0L4 20"></path>
+    </svg>
+  </button>
+
+  <div class="modalWrap">
+
+    <div class="uk-flex gap-100">
+      <div class="modalContent">
+        <h2 class="modalTitle">
+          Сотрудничество с дизайнерами
+        </h2>
+        <div class="fz-18 uk-text-uppercase color-yellow fw-light mb-30">
+          Выгодные условия
+        </div>
+        <div class="content fw-light">
+          <p>
+            Приглашаем дизайнеров интерьеров и ландшафтного дизайна к сотрудничеству.
+          </p>
+          <p>
+            Наша компания, специализирующаяся на террасных досках, предлагает вам специальную программу скидок и
+            возможность заказа монтажных работ. По запросу мы также предоставим образцы террасных досок и все
+            необходимые комплектующие для вашего проекта. Приглашаем к сотрудничеству и ждем ваших заказов!
+          </p>
+          <p>
+            Присоединяйтесь к нашему сообществу творческих партнеров и воплотите ваши самые смелые идеи в жизнь с
+            помощью наших террасных досок. С нами вы получите не только высококачественные материалы, но и надежного
+            партнера, готового поддержать вас на каждом этапе проекта.
+            Приглашаем к сотрудничеству и ждем заказов!
+          </p>
+        </div>
+      </div>
+      <div class="modalImage">
+        <img src="@img/admin/modal/image-1.jpg" alt="image">
+      </div>
+    </div>
+
+    <div class="modalForm">
+      <h3 class="h2 mb-4 color-white modalTitle">
+        Оставить заявку
+      </h3>
+      <div class="inputW">
+        <input type="tel" class="formInput bg--gray h-55" placeholder="+7 (___) ___-__-__" inputmode="text">
+      </div>
+      <button class="button button--brown w-100 rounded-10 formBtn">
+        Отправить
+      </button>
+      <div class="agreement">
+        <input type="checkbox" id="modalConnectAgree">
+        <label for="modalConnectAgree">
+          <div class="rect"></div>
+          <div class="agreementText">
+            Я даю согласие на обработку персональных данных
+          </div>
+        </label>
+      </div>
+    </div>
+  </div>
+
 </div>

@@ -1,0 +1,9 @@
+.faq {
+  .sectHead {
+    width: 360px;
+    flex-shrink: 0;
+  }
+  &Content {
+    width: 100%;
+  }
+}

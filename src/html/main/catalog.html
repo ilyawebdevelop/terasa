@@ -2,15 +2,20 @@
   <div class="container">
 
     <div class="uk-grid-small" uk-grid>
-      <div class="uk-width-1-4 uk-flex uk-flex-column">
+      <div class="uk-width-1-4@l uk-width-1-1 uk-flex uk-flex-column">
 
-        <div class="sectHead">
+        <div class="sectHead display-lg-flex justify-content-lg-between">
           <h2 class="h2">
             Продукция
           </h2>
+          <a href="#" class="text-link uk-margin-auto-top shopArchiveBtn-sm">
+            Все товары
+            <img src="@img/icons/arrow-btn.svg" alt="icon">
+          </a>
         </div>
 
-        <ul class="uk-subnav uk-subnav-pill brown-transp-tabs-nav uk-margin-bottom" uk-switcher="connect: .catalog-tabs">
+        <ul class="uk-subnav uk-subnav-pill brown-transp-tabs-nav uk-margin-bottom d-lg-none"
+          uk-switcher="connect: .catalog-tabs">
           <li><a href="#">Террасная доска</a></li>
           <li><a href="#">Ограждения</a></li>
           <li><a href="#">Реечные панели и фасадная доска</a></li>
@@ -19,13 +24,13 @@
           <li><a href="#">Кресла</a></li>
         </ul>
 
-        <a href="#" class="text-link uk-margin-auto-top">
+        <a href="#" class="text-link uk-margin-auto-top d-lg-none">
           Все товары
           <img src="@img/icons/arrow-btn.svg" alt="icon">
         </a>
 
       </div>
-      <div class="uk-width-3-4">
+      <div class="uk-width-3-4@l uk-width-1-1 d-lg-none">
 
         <div class="uk-switcher catalog-tabs uk-margin">
           <div class="sliderW">
@@ -343,6 +348,64 @@
           <div>Bazinga!</div>
         </div>
       </div>
+    </div>
+
+    <div class="catGrid catGrid--lg">
+
+      <a href="#" class="catCard catCard--full">
+        <img src="@img/admin/cat/image-1.png" alt="image" class="catCardImg">
+        <div class="catCardTitle">
+          Террасная доска
+        </div>
+        <div class="catCardPrice">
+          от 2390 ₽/м²
+        </div>
+      </a>
+      <a href="#" class="catCard">
+        <img src="@img/admin/cat/image-5.png" alt="image" class="catCardImg">
+        <div class="catCardTitle">
+          Ограждения
+        </div>
+        <div class="catCardPrice">
+          от 2390 ₽/м²
+        </div>
+      </a>
+      <a href="#" class="catCard">
+        <img src="@img/admin/cat/image-6.png" alt="image" class="catCardImg">
+        <div class="catCardTitle">
+          Заборная доска
+        </div>
+        <div class="catCardPrice">
+          от 2390 ₽/м²
+        </div>
+      </a>
+      <a href="#" class="catCard catCard--full">
+        <img src="@img/admin/cat/image-7.png" alt="image" class="catCardImg">
+        <div class="catCardTitle">
+          Реечные панели и фасадная доска
+        </div>
+        <div class="catCardPrice">
+          от 2390 ₽/м²
+        </div>
+      </a>
+      <a href="#" class="catCard">
+        <img src="@img/admin/cat/image-8.png" alt="image" class="catCardImg">
+        <div class="catCardTitle">
+          Грядки
+        </div>
+        <div class="catCardPrice">
+          от 2390 ₽/м²
+        </div>
+      </a>
+      <a href="#" class="catCard">
+        <img src="@img/admin/cat/image-9.png" alt="image" class="catCardImg">
+        <div class="catCardTitle">
+          Кресла
+        </div>
+        <div class="catCardPrice">
+          от 2390 ₽/м²
+        </div>
+      </a>
     </div>
 
   </div>

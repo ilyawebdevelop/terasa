@@ -1,6 +1,31 @@
 // Header
 .header {
+  .container {
+    @media(max-width: 575px) {
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+
+  &Logo {
+    img {
+      width: 170px;
+
+      @media(max-width: 1199px) {
+        width: 150px;
+      }
+
+      @media(max-width: 991px) {
+        width: 115px;
+      }
+    }
+  }
+
   &T {
+    @media(max-width: 991px) {
+      display: none;
+    }
+
     &W {
       display: flex;
       align-items: center;
@@ -16,22 +41,141 @@
       align-items: center;
     }
   }
+
   &B {
     padding-top: 16px;
     padding-bottom: 16px;
+
+    @media(max-width: 991px) {
+      padding-top: 15px;
+      padding-bottom: 15px;
+    }
+
     &W {
       display: flex;
       justify-content: space-between;
       align-items: center;
+      position: relative;
+      column-gap: 10px;
+
+      @media(max-width: 575px) {
+        padding-left: 15px;
+        padding-right: 15px;
+      }
     }
+
     &L {
       display: flex;
       align-items: center;
       column-gap: 34px;
+
+      @media(max-width: 1199px) {
+        column-gap: 10px;
+      }
     }
+
     &R {
       display: flex;
       column-gap: 8px;
+    }
+  }
+
+  &Catalog {
+    border-radius: 16px;
+    width: 100%;
+    left: 0 !important;
+    padding: 0;
+
+    &--portfolio {
+      width: 1000px;
+      border-radius: 20px;
+
+      // left: unset!important;
+    }
+
+    &Image {
+      border-radius: 8px;
+      height: 288px;
+      width: 440px;
+      object-fit: cover;
+      flex-shrink: 0;
+      @media(max-width: 1199px){
+        width: 330px;
+      }
+    }
+
+    &Grid {
+      display: flex;
+      padding: 60px;
+      column-gap: 90px;
+      @media(max-width: 1400px){
+        column-gap: 40px;
+        padding: 30px;
+      }
+    }
+
+    .catalogNav {
+      flex: 1;
+
+      ul {
+        li {
+          a {
+            padding: 14px 40px 14px 16px;
+            display: flex;
+            border-radius: 10px;
+            background-image: url('@img/icons/arrow-btn.svg');
+            background-repeat: no-repeat;
+            background-position: right 16px center;
+            background-size: 16px;
+            font-weight: 300;
+            color: #000;
+
+            &:hover {
+              background-color: #FAF6EE;
+            }
+          }
+        }
+      }
+    }
+
+    .catalogCalcW {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      row-gap: 15px;
+    }
+
+    .catalogCalcLink {
+      display: flex;
+      align-items: center;
+      column-gap: 30px;
+      height: 50%;
+      background-color: #F8F8F8;
+      padding-left: 30px;
+      padding-right: 30px;
+      border-radius: 16px;
+      @media(max-width: 1199px){
+        column-gap: 15px;
+        padding-left: 15px;
+        padding-right: 15px;
+      }
+
+      &Title {
+        color: #000;
+        font-size: 22px;
+        margin-bottom: 10px;
+        @media(max-width: 1199px){
+          font-size: 18px;
+        }
+      }
+
+      &>img {
+        width: 32px;
+      }
+
+      &:hover {
+        background-color: #FAF6EE;
+      }
     }
   }
 }
@@ -67,12 +211,21 @@
 }
 
 .headerBNav {
+  @media(max-width: 991px) {
+    display: none;
+  }
+
   .uk-dropdown {
     border-radius: 10px;
   }
+
   ul {
     display: flex;
     column-gap: 35px;
+
+    @media(max-width: 1199px) {
+      column-gap: 15px;
+    }
 
     li {
       &.has-submenu {
@@ -83,11 +236,13 @@
           background-repeat: no-repeat;
           padding-right: 26px;
           transition: background .2s linear, color .2s linear;
+
           &:hover {
             background-image: url('@img/icons/drop-brown.svg');
           }
         }
       }
+
       a {
         &:hover {
           color: #D1BA94;
@@ -95,7 +250,7 @@
 
         &.uk-button {
           height: fit-content;
-          padding-left: 0;   
+          padding-left: 0;
           line-height: normal;
           font-size: 15px;
           text-transform: unset;
@@ -108,10 +263,122 @@
   .sub-menu {
     display: flex;
     flex-direction: column;
+
     li {
-      &:not(:last-child){
+      &:not(:last-child) {
         margin-bottom: 10px;
       }
     }
+  }
+}
+
+.portfolioNavW {
+  .catalogNav {
+    ul {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      column-gap: 60px;
+
+      li {
+        grid-column: 6 span;
+
+        a {
+          display: flex;
+          align-items: center;
+          column-gap: 20px;
+          padding: 8px;
+          font-weight: 300;
+          color: #000;
+          border-radius: 10px;
+          padding-right: 44px;
+          background-image: url('@img/icons/arrow-btn.svg');
+          background-size: 16px;
+          background-repeat: no-repeat;
+          background-position: right 8px center;
+
+          &:hover {
+            background-color: #FAF6EE;
+          }
+
+          img {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+            border-radius: 6px;
+          }
+        }
+      }
+    }
+  }
+}
+
+.headerMobile {
+  padding: 10px 15px 15px;
+  width: 100%;
+  max-width: 100% !important;
+  left: 0 !important;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow-y: auto;
+
+  @media(max-width: 575px) {
+    height: calc(100vh - 68px);
+    box-shadow: none;
+    background-color: #FAFAFA;
+  }
+
+  ul {
+    li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #F0F0F0;
+
+      a {
+        font-size: 14px;
+        color: #000;
+        padding-top: 15px;
+        padding-bottom: 15px;
+
+      }
+    }
+  }
+
+  &.uk-open {
+    display: flex;
+  }
+}
+
+.headerTContacts--sm {
+  display: flex;
+  flex-direction: column;
+  color: #000;
+  align-items: flex-start;
+  row-gap: 10px;
+}
+
+.mobile-submenu-btn {
+  width: 30px;
+  justify-content: center;
+  display: flex;
+}
+
+.menu-inner,
+.menu-inner-services {
+  top: 1px !important;
+  box-shadow: none;
+  background-color: #FAFAFA;
+  padding: 10px 15px 15px;
+  width: 100%;
+  max-width: 100% !important;
+  left: 0 !important;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow-y: auto;
+}
+.menu-inner-prev,
+.menu-inner-prev-services {
+  img {
+    object-fit: contain;
   }
 }

@@ -1,39 +1,6 @@
 <!-- Header -->
 <header class="header" id="header">
-  <div class="headerT">
-    <div class="container">
-      <div class="headerTW">
-        <div class="uk-inline headerCities">
-          <button class="button button--transparent-brown rounded-10 h-44" type="button">
-            <img src="@img/icons/place.svg" alt="icon">
-            Казань
-          </button>
-          <div class="headerCitiesMenu" uk-dropdown="mode: click">
-            <ul>
-              <li>
-                <a href="#">
-                  <img src="@img/icons/place.svg" alt="icon">
-                  Санкт-Петербург
-                </a>
-              </li>
-              <li>
-                <a href="#">
-                  <img src="@img/icons/place.svg" alt="icon">
-                  Москва
-                </a>
-              </li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="headerTContacts">
-          <span>Казань, ул. Мансура Хасанова, д. 15</span>
-          <a class="fz-20 color-black" href="tel:+78432121854">+7 (843) 212-18-54</a>
-        </div>
-
-      </div>
-    </div>
-  </div>
+  @@include('header/header-top.html',{})
   <div class="headerB">
     <div class="container">
       <div class="headerBW">
@@ -41,88 +8,55 @@
           <a href="#" class="headerLogo">
             <img src="@img/admin/logo/logo.svg" alt="logo">
           </a>
-          <button class="headerCatalogBtn button button--brown-light rounded-10">
+          <button class="headerCatalogBtn button button--brown-light rounded-10 d-lg-none">
             Каталог
             <img src="@img/icons/btn-line.svg" alt="icon">
           </button>
+          <div class="headerCatalog uk-dropdown-large" uk-dropdown="mode: click;">
+
+            <div class="headerCatalogGrid">
+              <nav class="catalogNav">
+                <ul>
+                  <li><a href="#">Террасная доска</a></li>
+                  <li><a href="#">Ограждения</a></li>
+                  <li><a href="#">Реечные панели и фасадная доска</a></li>
+                  <li><a href="#">Заборная доска</a></li>
+                  <li><a href="#">Грядки</a></li>
+                  <li><a href="#">Кресла</a></li>
+                </ul>
+              </nav>
+
+              <img src="@img/admin/intro/image-1.jpg" alt="image" class="headerCatalogImage catalogGridCol">
+
+              <div class="catalogCalcW">
+                <a href="#" class="catalogCalcLink">
+                  <img src="@img/icons/calc.svg" alt="icon">
+                  <div class="catalogCalcLinkText">
+                    <div class="catalogCalcLinkTitle">Калькулятор террасы</div>
+                    <div class="catalogCalcLinkBtn">
+                      Перейти
+                      <img src="@img/icons/btn-arrow-brown.svg" alt="icon">
+                    </div>
+                  </div>
+                </a>
+                <a href="#" class="catalogCalcLink">
+                  <img src="@img/icons/color.svg" alt="icon">
+                  <div class="catalogCalcLinkText">
+                    <div class="catalogCalcLinkTitle">Подбор по цвету</div>
+                    <div class="catalogCalcLinkBtn">
+                      Выбрать цвет
+                      <img src="@img/icons/btn-arrow-brown.svg" alt="icon">
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+            </div>
+
+          </div>
         </div>
-        <nav class="headerBNav">
-          <ul>
-            <li>
-              <a href="#">
-                Услуги
-              </a>
-            </li>
-            <li class="has-submenu">
-              <a href="#">
-                Проекты
-              </a>
-              <ul class="sub-menu">
-                <li>
-                  <a href="#">Терраса на эксплуатируемой кровле</a>
-                </li>
-                <li>
-                  <a href="#">Проект 2</a>
-                </li>
-                <li>
-                  <a href="#">Проект 3</a>
-                </li>
-                <li>
-                  <a href="#">Проект 4</a>
-                </li>
-              </ul>
-            </li>
-            <li>
-              <a href="#">
-                О компании
-              </a>
-            </li>
-            <li class="has-submenu">
-              <a href="#">
-                Еще
-              </a>
-              <ul class="sub-menu">
-                <li>
-                  <a href="#">
-                    Доставка
-                  </a>
-                </li>
-                <li>
-                  <a href="#">
-                    Сервисный центр
-                  </a>
-                </li>
-                <li>
-                  <a href="#">
-                    Сезонное хранение
-                  </a>
-                </li>
-                <li>
-                  <a href="#">
-                    Консультация
-                  </a>
-                </li>
-                <li>
-                  <a href="#">
-                    Замер и расчет
-                  </a>
-                </li>
-              </ul>
-            </li>
-          </ul>
-        </nav>
-        <div class="headerBR">
-          <button class="button button--brown rounded-10" type="button">
-            Заказать расчет
-          </button>
-          <button class="headerWishlistBtn round-btn round-btn--transparent-brown">
-            <img src="@img/icons/heart.svg" alt="icon">
-          </button>
-          <button class="headerCartBtn round-btn round-btn--transparent-brown">
-            <img src="@img/icons/cart.svg" alt="icon">
-            <span class="count">2</span>
-          </button>
-        </div>
+        @@include('header/header-b-nav.html',{})
+        @@include('header/header-b-right.html',{})
       </div>
     </div>
   </div>

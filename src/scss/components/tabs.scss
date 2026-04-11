@@ -7,8 +7,6 @@
     width: fit-content;
     border-radius: 15px;
 
-    &-item {}
-
     &-btn {
       height: 40px;
       display: flex;
@@ -55,6 +53,9 @@
       text-transform: unset;
       font-weight: 300;
       font-size: 15px;
+      @media(max-width: 1400px){
+        font-size: 14px;
+      }
     }
 
     &.uk-active {
@@ -68,7 +69,18 @@
 
 .text-tabs-nav.uk-subnav-pill {
   column-gap: 35px;
+  row-gap: 10px;
   padding-left: 0;
+  @media(max-width: 575px){
+    flex-wrap: nowrap;
+    width: calc(100% + 30px);
+    overflow-x: scroll;
+    justify-content: flex-start;
+    margin-left: -15px!important;
+    padding-left: 15px;
+    padding-right: 15px;
+    column-gap: 24px;
+  }
 
   li {
     padding-left: 0;
@@ -80,6 +92,10 @@
       font-weight: 400;
       font-size: 15px;
       transition: color .2s linear;
+      @media(max-width: 991px){
+        font-size: 14px;
+      }
+
       &:hover {
         color: #D1BA94;
       }
@@ -92,4 +108,36 @@
       }
     }
   }
+}
+
+.white-tabs-nav.uk-subnav-pill {
+  column-gap: 4px;
+  padding-left: 0;
+
+  li {
+    padding-left: 0;
+    a {
+      padding: 15px;
+      color: #000;
+      text-transform: unset;
+      font-size: 14px;
+      border-radius: 6px;
+      transition: color .2s linear;
+      backdrop-filter: blur(25px);
+      background: rgba(255, 255, 255, 0.65);
+
+
+      &:hover {
+        color: #000;
+      }
+    }
+
+    &.uk-active {
+      a {
+        color: #000;
+        background-color: #fff;
+      }
+    }
+  }
+
 }

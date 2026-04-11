@@ -1,6 +1,6 @@
 .aioseo-breadcrumbs {
-  font-size: 16px;
-  color: rgba(0, 0, 0, 0.6);
+  font-size: 14px;
+  color: #ADADAD;
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -9,6 +9,10 @@
   column-gap: 12px;
   -ms-flex-wrap: wrap;
   flex-wrap: wrap;
+  font-weight: 300;
+  @media(max-width: 1199px){
+    font-size: 12px;
+  }
 }
 
 .aioseo-breadcrumbs a {

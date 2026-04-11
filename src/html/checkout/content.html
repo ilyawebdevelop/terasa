@@ -1,0 +1,54 @@
+<section class="sect sect--pt-50">
+  <div class="container">
+    <div class="cartW">
+      <div class="cartContent">
+        <div class="uk-child-width-expand uk-grid-collapse gap-4 mb-4" uk-grid>
+          <div class="inputW">
+            <input type="text" class="formInput" placeholder="Ваше имя">
+          </div>
+          <div class="inputW">
+            <input type="tel" class="formInput" placeholder="Ваш номер телефона*">
+          </div>
+          <div class="inputW">
+            <input type="tel" class="formInput" placeholder="Населенный пункт">
+          </div>
+        </div>
+        <div class="formText mb-4">
+          <textarea name="comment" id="comment" placeholder="Ваш комментарий или пожелания"></textarea>
+        </div>
+        <h4 class="mb-4">Наши услуги</h4>
+        <div class="checkboxWrap uk-flex gap-3">
+          <div class="checkbox">
+            <input id="service_1" type="radio" name="services" checked hidden>
+            <label class="uk-flex uk-flex-middle" for="service_1">
+              <div class="rect"></div>
+              <div class="checkbox-text fw-light">
+                Нужен замер площадки
+              </div>
+            </label>
+          </div>
+          <div class="checkbox">
+            <input id="service_2" type="radio" name="services" hidden>
+            <label class="uk-flex uk-flex-middle" for="service_2">
+              <div class="rect"></div>
+              <div class="checkbox-text fw-light">
+                Нужна доставка
+              </div>
+            </label>
+          </div>
+          <div class="checkbox">
+            <input id="service_3" type="radio" name="services" hidden>
+            <label class="uk-flex uk-flex-middle" for="service_3">
+              <div class="rect"></div>
+              <div class="checkbox-text fw-light">
+                Нужен монтаж
+              </div>
+            </label>
+          </div>
+        </div>
+      </div>
+      @@include('../checkout/cart-order.html',{})
+    </div>
+
+  </div>
+</section>
