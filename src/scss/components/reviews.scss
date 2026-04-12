@@ -1,6 +1,6 @@
 .reviews {
   @media(max-width: 991px){
-    padding-top: 0;
+    // padding-top: 0;
   }
   .navArrowW {
     display: none;
@@ -81,6 +81,9 @@
   img {
     width: 80px;
     transition: opacity .2s linear;
+    @media(max-width: 575px){
+      width: 60px;
+    }
   }
 }
 .reviewsVideoSlider {

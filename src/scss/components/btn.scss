@@ -144,6 +144,11 @@
       height: 46px;
     }
   }
+    &.h-lg-44 {
+    @media(max-width: 991px){
+      height: 44px;
+    }
+  }
 
   // &:hover {
   //   color: unset;
@@ -163,6 +168,11 @@
   }
   &.button-lg-w-100 {
     @media(max-width: 991px){
+      width: 100%;
+    }
+  }
+  &.button-sm-w-100 {
+    @media(max-width: 575px){
       width: 100%;
     }
   }
@@ -275,6 +285,12 @@
 
   &.h-36 {
     height: 36px;
+  }
+  &-lg-rect {
+    @media(max-width: 991px){
+      border-radius: 12px;
+      width: 100%;
+    }
   }
 }
 

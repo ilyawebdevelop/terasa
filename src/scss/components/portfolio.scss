@@ -89,6 +89,7 @@
       text-transform: unset;
       @media(max-width: 991px){
         font-size: 14px;
+        margin-bottom: 15px;
       }
     }
 
@@ -174,6 +175,10 @@
   grid-template-columns: repeat(12, 1fr);
   column-gap: 24px;
   row-gap: 40px;
+  @media(max-width: 767px){
+    column-gap: 10px;
+    row-gap: 25px;
+  }
 
   .portfolioCardLg {
     grid-column: 6 span;
@@ -181,6 +186,12 @@
 
   .portfolioCard {
     grid-column: 3 span;
+    @media(max-width: 1199px){
+      grid-column: 6 span;
+    }
+    @media(max-width: 575px){
+      grid-column: 12 span;
+    }
   }
 }
 
@@ -232,5 +243,42 @@
     height: 500px;
     object-fit: cover;
     border-radius: 12px;
+    @media(max-width: 1600px){
+      height: 400px;
+    }
+    @media(max-width: 1400px){
+      height: 300px;
+    }
+    @media(max-width: 575px){
+      height: 250px;
+    }
+  }
+}
+.portfolio-gal-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 20px;
+  @media(max-width: 1199px){
+    gap: 15px;
+  }
+  @media(max-width: 767px){
+    gap: 10px;
+  }
+  &>.portfolio-image {
+    grid-column: 6 span;
+    @media(max-width: 575px){
+      grid-column: 12 span;
+    }
+    &>.portfolio-image {
+      @media(max-width: 575px){
+        grid-column: 6 span;
+      }
+    }
+  }
+}
+.portfolioSlide-sm-first-slide {
+  display: none;
+  @media(max-width: 991px){
+    display: block;
   }
 }

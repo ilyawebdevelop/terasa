@@ -1,17 +1,16 @@
 <section class="sect sliderW bg--gray pt-0">
   <div class="container">
 
-    <div class="uk-flex uk-flex-middle uk-flex-between gap-4 sectHead">
+    <div class="uk-flex uk-flex-middle justify-content-lg-center uk-flex-between gap-4 sectHead">
       <h2 class="h2">
         Товары для монтажа
       </h2>
-      <div class="navArrowW">
+      <div class="navArrowW d-lg-none">
         <button class="navArrow navArrow--black navArrowPrev rounded-10">
           <svg style="width: 7px; height: 13px;">
             <use xlink:href="img/icons/icons.svg#slider-prev"></use>
           </svg>
         </button>
-        <div class="swiper-pagination"></div>
         <button class="navArrow navArrow--black navArrowNext rounded-10">
           <svg style="width: 7px; height: 13px;">
             <use xlink:href="img/icons/icons.svg#slider-next"></use>
@@ -20,29 +19,24 @@
       </div>
     </div>
 
-    <div class="swiper productSlider">
+    <div class="swiper productSlider productTwoSlider">
       <div class="swiper-wrapper">
 
         <div class="swiper-slide">
-          @@include('../shop/card-sm-1.html',{})
+          @@include('../shop/card-sm-1-more.html',{})
         </div>
         <div class="swiper-slide">
-          @@include('../shop/card-sm-2.html',{})
+          @@include('../shop/card-sm-2-more.html',{})
         </div>
         <div class="swiper-slide">
-          @@include('../shop/card-sm-3.html',{})
+          @@include('../shop/card-sm-1-more.html',{})
         </div>
         <div class="swiper-slide">
-          @@include('../shop/card-sm-4.html',{})
-        </div>
-        <div class="swiper-slide">
-          @@include('../shop/card-sm-1.html',{})
-        </div>
-        <div class="swiper-slide">
-          @@include('../shop/card-sm-2.html',{})
+          @@include('../shop/card-sm-2-more.html',{})
         </div>
 
       </div>
+      <div class="swiper-pagination swiper-pagination-block"></div>
     </div>
 
   </div>

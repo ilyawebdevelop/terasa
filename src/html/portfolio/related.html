@@ -1,17 +1,16 @@
 <section class="sect sliderW bg--gray">
   <div class="container">
 
-    <div class="uk-flex uk-flex-middle uk-flex-between gap-4 sectHead">
+    <div class="uk-flex uk-flex-middle uk-flex-between gap-4 sectHead justify-content-lg-center">
       <h2 class="h2">
         Товары для монтажа
       </h2>
-      <div class="navArrowW">
+      <div class="navArrowW d-lg-none">
         <button class="navArrow navArrow--black navArrowPrev rounded-10">
           <svg style="width: 7px; height: 13px;">
             <use xlink:href="img/icons/icons.svg#slider-prev"></use>
           </svg>
-        </button>
-        <div class="swiper-pagination"></div>
+        </button>      
         <button class="navArrow navArrow--black navArrowNext rounded-10">
           <svg style="width: 7px; height: 13px;">
             <use xlink:href="img/icons/icons.svg#slider-next"></use>
@@ -20,7 +19,7 @@
       </div>
     </div>
 
-    <div class="swiper productSlider">
+    <div class="swiper productSlider productOneSlider">
       <div class="swiper-wrapper">
 
         <div class="swiper-slide">
@@ -43,6 +42,7 @@
         </div>
 
       </div>
+      <div class="swiper-pagination swiper-pagination-block"></div>
     </div>
 
   </div>

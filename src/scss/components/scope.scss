@@ -5,12 +5,26 @@
   }
 }
 
+.scopeList {
+  @media(max-width: 1199px) {
+    flex-wrap: wrap;
+    max-width: 800px;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
 .scopeItem {
   padding: 25px;
   box-shadow: 0 0 30px 0 rgba(0, 0, 0, 0.1);
   background: #fff;
   border-radius: 12px;
   max-width: 300px;
+
+  @media(max-width: 575px) {
+    max-width: 100%;
+  }
 
   img {
     width: 36px;
@@ -19,7 +33,7 @@
   &Title {
     margin-top: 20px;
     margin-bottom: 20px;
-    font-size: 20px;  
+    font-size: 20px;
   }
 
   &Descr {
@@ -31,6 +45,10 @@
 
 .scope-wrap {
   position: relative;
+
+  @media(max-width: 1199px) {
+    flex-direction: column-reverse;
+  }
 }
 
 .scopeContent {
@@ -42,15 +60,51 @@
   flex-direction: column;
   align-items: flex-end;
   row-gap: 50px;
+
+  @media(max-width: 1199px) {
+    transform: none;
+    align-items: center;
+    row-gap: 25px;
+    position: relative;
+    z-index: 1;
+  }
 }
 
 .scopeImage {
   flex-shrink: 0;
+
+  @media(max-width: 1199px) {
+    margin-top: -30px;
+  }
+  @media(max-width: 575px){
+    margin-left: -15px;
+    margin-right: -15px;
+    margin-top: -60px;
+  }
 
   img {
     width: 1015px;
     height: 512px;
     object-fit: cover;
     border-radius: 12px;
+
+    @media(max-width: 1600px) {
+      width: 940px;
+    }
+
+    @media(max-width: 1400px) {
+      width: 760px;
+    }
+
+    @media(max-width: 1199px) {
+      width: 100%;
+    }
+    @media(max-width: 767px){
+      height: 300px;
+    }
+    @media(max-width: 575px){
+      height: 65vw;
+      border-radius: 0;
+    }
   }
 }

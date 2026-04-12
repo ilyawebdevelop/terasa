@@ -36,6 +36,9 @@
       margin-bottom: 0;
       margin-top: 16px;
       margin-right: 200px;
+      @media(max-width: 1199px){
+        margin-right: 0;
+      }
     }
   }
 
@@ -231,4 +234,18 @@
   right: 0;
   position: absolute;
   bottom: 0;
+  @media(max-width: 991px){
+    width: 300px;    
+  }
+  &--lg {
+    @media(max-width: 991px){
+      display: none;
+    }
+  }
+  &--sm {
+    display: none;
+    @media(max-width: 991px){
+      display: block;
+    }
+  }
 }

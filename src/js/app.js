@@ -353,29 +353,70 @@ document.querySelectorAll('.productCardSlider').forEach(n => {
   });
 });
 
-// Инициализация слайдера productSlider
-document.querySelectorAll('.productSlider').forEach(n => {
-  const mySwiperProducts = new Swiper(n, {
+// Инициализация слайдера productOneSlider
+document.querySelectorAll('.productOneSlider').forEach(n => {
+  const mySwiperProductsOne = new Swiper(n, {
     slidesPerView: 4,
     spaceBetween: 20,
     speed: 600,
-    autoplay: true,
+    // autoplay: true,
     navigation: {
       prevEl: n.closest('.sliderW').querySelector('.navArrowPrev'),
       nextEl: n.closest('.sliderW').querySelector('.navArrowNext'),
     },
+    pagination: {
+      el: n.querySelector('.swiper-pagination-block'),
+      clickable: true,
+      type: 'bullets',
+    },
+    breakpoints: {
+      0: {
+        slidesPerView: 1,
+        spaceBetween: 15,
+      },
+      768: {
+        spaceBetween: 20,
+        slidesPerView: 2,
+      },
+      1200: {
+        slidesPerView: 3,
+      },
+      1600: {
+        slidesPerView: 4,
+      },
+    },
+  });
+});
+
+// Инициализация слайдера productTwoSlider
+document.querySelectorAll('.productTwoSlider').forEach(n => {
+  const mySwiperProductsTwo = new Swiper(n, {
+    slidesPerView: 4,
+    spaceBetween: 20,
+    speed: 600,
+    // autoplay: true,
+    navigation: {
+      prevEl: n.closest('.sliderW').querySelector('.navArrowPrev'),
+      nextEl: n.closest('.sliderW').querySelector('.navArrowNext'),
+    },
+    pagination: {
+      el: n.querySelector('.swiper-pagination-block'),
+      clickable: true,
+      type: 'bullets',
+    },
     breakpoints: {
       0: {
         slidesPerView: 2,
-        spaceBetween: 15,
-      },
-      576: {
-        spaceBetween: 20,
+        spaceBetween: 10,
       },
       768: {
-        slidesPerView: 3,
+        spaceBetween: 20,
+        slidesPerView: 2,
       },
       1200: {
+        slidesPerView: 3,
+      },
+      1600: {
         slidesPerView: 4,
       },
     },
@@ -522,6 +563,16 @@ document.querySelectorAll('.prodDocSlider').forEach(n => {
       el: n.closest('.sliderW').querySelector('.swiper-scrollbar'),
       draggable: true,
     },
+    breakpoints: {
+      0: {
+        slidesPerView: 2,
+        spaceBetween: 10,
+      },
+      992: {
+        slidesPerView: 1,
+        spaceBetween: 20,
+      },
+    },
   });
 });
 
@@ -635,9 +686,9 @@ let shopFilterBtn = document.querySelector('.shopFilterBtn');
 if (mediaQueryMax991.matches) {
 
 }
-shopFilterClose.addEventListener('click', () => {
+shopFilterClose?.addEventListener('click', () => {
   shopFilter.classList.add('hidden');
 });
-shopFilterBtn.addEventListener('click', () => {
+shopFilterBtn?.addEventListener('click', () => {
   shopFilter.classList.toggle('hidden');
 });

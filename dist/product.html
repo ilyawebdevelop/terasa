@@ -404,13 +404,11 @@
     </div>
   </div>
 </div>
-			<section class="sect pageSect--mt-30 pt-0 pb-0 sliderW">
+			<section class="sect pageSect--mt-30 pt-0 sliderW">
   <div class="container">
     <div class="productW">
 
-
       <div class="productLeft">
-
 
         <div class="productGallery uk-position-relative">
           <ul class="uk-subnav uk-subnav-pill white-tabs-nav" uk-switcher="connect: .productMainTabs">
@@ -1066,6 +1064,50 @@
 
             </div>
 
+            <div class="swiper-slide portfolioSlide portfolioSlide-sm-first-slide">
+              <div class="portfolioCard">
+                <a class="portfolioCardImageW" href="#">
+                  <img src="img/admin/portfolio/image-2.jpg" alt="image" class="portfolioCardImage">
+                </a>
+
+                <a href="#" class="portfolioCardTitle">
+                  Терраса без кровли, пос. Брайт Парк
+                </a>
+                <div class="portfolioCardMatherials uk-button">
+                  <img src="img/icons/matherials.svg" alt="icon">
+                  Используемые материалы
+                </div>
+                <div class="matherialBlock" uk-drop="mode: click; pos: top-left;">
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="img/admin/cat/image-1.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 2 349 ₽/м2</span>
+                        <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                  <a href="#" class="matherialBlockItem uk-flex uk-flex-middle gap-10">
+                    <img src="img/admin/cat/image-4.png" alt="image" class="matherialBlockItemImg">
+                    <div class="uk-flex uk-flex-column gap-10 w-100">
+                      <span class="matherialBlockItemTitle">Доска универсальная полнотелая двухсторонняя
+                        (10*140*2000)</span>
+                      <div class="uk-flex uk-flex-middle uk-flex-between color-gray fz-14 fw-light">
+                        <span>от 12 349 ₽/м2</span>
+                        <img src="img/icons/arrow-btn-gray.svg" alt="icon">
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <a href="#" class="button button--brown-light px-20 rounded-10">
+                  Подробнее
+                  <img src="img/icons/arrow-btn.svg" alt="icon">
+                </a>
+              </div>
+            </div>
+
             <div class="swiper-slide portfolioSlide">
               <div class="portfolioCard">
                 <a class="portfolioCardImageW" href="#">
@@ -1527,17 +1569,16 @@
 			<section class="sect sliderW bg--gray pt-0">
   <div class="container">
 
-    <div class="uk-flex uk-flex-middle uk-flex-between gap-4 sectHead">
+    <div class="uk-flex uk-flex-middle justify-content-lg-center uk-flex-between gap-4 sectHead">
       <h2 class="h2">
         Товары для монтажа
       </h2>
-      <div class="navArrowW">
+      <div class="navArrowW d-lg-none">
         <button class="navArrow navArrow--black navArrowPrev rounded-10">
           <svg style="width: 7px; height: 13px;">
             <use xlink:href="img/icons/icons.svg#slider-prev"></use>
           </svg>
         </button>
-        <div class="swiper-pagination"></div>
         <button class="navArrow navArrow--black navArrowNext rounded-10">
           <svg style="width: 7px; height: 13px;">
             <use xlink:href="img/icons/icons.svg#slider-next"></use>
@@ -1546,11 +1587,11 @@
       </div>
     </div>
 
-    <div class="swiper productSlider">
+    <div class="swiper productSlider productTwoSlider">
       <div class="swiper-wrapper">
 
         <div class="swiper-slide">
-          <div class="productSmCard productCard">
+          <div class="productSmCard productSmCard--two productCard">
 
   <div class="swiper productCardSlider">
     <div class="swiper-wrapper">
@@ -1570,7 +1611,7 @@
     </div>
     <div class="swiper-pagination"></div>
   </div>
-  <div class="productCardContent p-20">
+  <div class="productCardContent p-20 p-lg-15">
     <a href="#" class="productCardTitle">Винтовая свая СВС 76</a>
 
     <div class="productCardPriceW border-t-none uk-padding-remove-top">
@@ -1580,15 +1621,15 @@
       <div class="productCardPriceOld">2 500 ₽/шт.</div>
     </div>
 
-    <div class="productCardAction uk-flex uk-flex-wrap gap-10">
-      <a href="#" class="round-btn round-btn--brown rounded-10 px-25">
-
+    <div class="productCardAction uk-flex uk-flex-wrap gap-10 gap-10-lg-5">
+      <a href="#" class="round-btn round-btn--brown rounded-10 px-25 round-btn-lg-rect gap-10">
+        <span class="fz-14 d-none-lg-block">Подробнее</span>
         <img class="w-16" src="img/icons/arrow-btn.svg" alt="icon">
       </a>
-      <a href="#" class="button button--brown rounded-10 px-20 uk-flex-1 uk-text-nowrap">
+      <a href="#" class="button button--brown rounded-10 px-20 uk-flex-1 uk-text-nowrap h-lg-44 d-lg-none">
         Добавить в корзину
       </a>
-      <button class="headerWishlistBtn round-btn round-btn--brown">
+      <button class="headerWishlistBtn round-btn round-btn--brown d-lg-none">
         <svg>
           <use xlink:href="img/icons/icons.svg#heart"></use>
         </svg>
@@ -1600,7 +1641,7 @@
 </div>
         </div>
         <div class="swiper-slide">
-          <div class="productSmCard productCard">
+          <div class="productSmCard productSmCard--two productCard">
 
   <div class="swiper productCardSlider">
     <div class="swiper-wrapper">
@@ -1620,7 +1661,7 @@
     </div>
     <div class="swiper-pagination"></div>
   </div>
-  <div class="productCardContent p-20">
+  <div class="productCardContent p-20 p-lg-15">
     <a href="#" class="productCardTitle">Саморезы по дереву 60 мм</a>
 
     <div class="productCardPriceW border-t-none uk-padding-remove-top">
@@ -1630,15 +1671,15 @@
       <div class="productCardPriceOld">5 200 ₽/упак.</div>
     </div>
 
-    <div class="productCardAction uk-flex uk-flex-wrap gap-10">
-      <a href="#" class="round-btn round-btn--brown rounded-10 px-25">
-
+    <div class="productCardAction uk-flex uk-flex-wrap gap-10 gap-10-lg-5">
+      <a href="#" class="round-btn round-btn--brown rounded-10 px-25 round-btn-lg-rect gap-10">
+        <span class="fz-14 d-none-lg-block">Подробнее</span>
         <img class="w-16" src="img/icons/arrow-btn.svg" alt="icon">
       </a>
-      <a href="#" class="button button--brown rounded-10 px-20 uk-flex-1 uk-text-nowrap">
+      <a href="#" class="button button--brown rounded-10 px-20 uk-flex-1 uk-text-nowrap h-lg-44 d-lg-none">
         Добавить в корзину
       </a>
-      <button class="headerWishlistBtn round-btn round-btn--brown">
+      <button class="headerWishlistBtn round-btn round-btn--brown d-lg-none">
         <svg>
           <use xlink:href="img/icons/icons.svg#heart"></use>
         </svg>
@@ -1650,105 +1691,7 @@
 </div>
         </div>
         <div class="swiper-slide">
-          <div class="productSmCard productCard">
-
-  <div class="swiper productCardSlider">
-    <div class="swiper-wrapper">
-
-      <div class="swiper-slide productSmCardSlide">
-        <img src="img/admin/shop/product-3.png" alt="product">
-      </div>
-
-      <div class="swiper-slide productSmCardSlide">
-        <img src="img/admin/shop/product-2.png" alt="product">
-      </div>
-
-      <div class="swiper-slide productSmCardSlide">
-        <img src="img/admin/shop/product-1.png" alt="product">
-      </div>
-
-    </div>
-    <div class="swiper-pagination"></div>
-  </div>
-  <div class="productCardContent p-20">
-    <a href="#" class="productCardTitle">Монтажные лаги 40х30</a>
-
-    <div class="productCardPriceW border-t-none uk-padding-remove-top">
-      <div class="productCardPriceTop">
-        <div class="productCardPriceStrong">2 349 ₽/м2</div>
-      </div>     
-    </div>
-
-    <div class="productCardAction uk-flex uk-flex-wrap gap-10">
-      <a href="#" class="round-btn round-btn--brown rounded-10 px-25">
-
-        <img class="w-16" src="img/icons/arrow-btn.svg" alt="icon">
-      </a>
-      <a href="#" class="button button--brown rounded-10 px-20 uk-flex-1 uk-text-nowrap">
-        Добавить в корзину
-      </a>
-      <button class="headerWishlistBtn round-btn round-btn--brown">
-        <svg>
-          <use xlink:href="img/icons/icons.svg#heart"></use>
-        </svg>
-      </button>
-    </div>
-
-  </div>
-
-</div>
-        </div>
-        <div class="swiper-slide">
-          <div class="productSmCard productCard">
-
-  <div class="swiper productCardSlider">
-    <div class="swiper-wrapper">
-
-      <div class="swiper-slide productSmCardSlide">
-        <img src="img/admin/shop/product-4.png" alt="product">
-      </div>
-
-      <div class="swiper-slide productSmCardSlide">
-        <img src="img/admin/shop/product-1.png" alt="product">
-      </div>
-
-      <div class="swiper-slide productSmCardSlide">
-        <img src="img/admin/shop/product-2.png" alt="product">
-      </div>
-
-    </div>
-    <div class="swiper-pagination"></div>
-  </div>
-  <div class="productCardContent p-20">
-    <a href="#" class="productCardTitle">Клемма монтажная</a>
-
-    <div class="productCardPriceW border-t-none uk-padding-remove-top">
-      <div class="productCardPriceTop">
-        <div class="productCardPriceStrong">249 ₽/100 шт.</div>
-      </div>     
-    </div>
-
-    <div class="productCardAction uk-flex uk-flex-wrap gap-10">
-      <a href="#" class="round-btn round-btn--brown rounded-10 px-25">
-
-        <img class="w-16" src="img/icons/arrow-btn.svg" alt="icon">
-      </a>
-      <a href="#" class="button button--brown rounded-10 px-20 uk-flex-1 uk-text-nowrap">
-        Добавить в корзину
-      </a>
-      <button class="headerWishlistBtn round-btn round-btn--brown">
-        <svg>
-          <use xlink:href="img/icons/icons.svg#heart"></use>
-        </svg>
-      </button>
-    </div>
-
-  </div>
-
-</div>
-        </div>
-        <div class="swiper-slide">
-          <div class="productSmCard productCard">
+          <div class="productSmCard productSmCard--two productCard">
 
   <div class="swiper productCardSlider">
     <div class="swiper-wrapper">
@@ -1768,7 +1711,7 @@
     </div>
     <div class="swiper-pagination"></div>
   </div>
-  <div class="productCardContent p-20">
+  <div class="productCardContent p-20 p-lg-15">
     <a href="#" class="productCardTitle">Винтовая свая СВС 76</a>
 
     <div class="productCardPriceW border-t-none uk-padding-remove-top">
@@ -1778,15 +1721,15 @@
       <div class="productCardPriceOld">2 500 ₽/шт.</div>
     </div>
 
-    <div class="productCardAction uk-flex uk-flex-wrap gap-10">
-      <a href="#" class="round-btn round-btn--brown rounded-10 px-25">
-
+    <div class="productCardAction uk-flex uk-flex-wrap gap-10 gap-10-lg-5">
+      <a href="#" class="round-btn round-btn--brown rounded-10 px-25 round-btn-lg-rect gap-10">
+        <span class="fz-14 d-none-lg-block">Подробнее</span>
         <img class="w-16" src="img/icons/arrow-btn.svg" alt="icon">
       </a>
-      <a href="#" class="button button--brown rounded-10 px-20 uk-flex-1 uk-text-nowrap">
+      <a href="#" class="button button--brown rounded-10 px-20 uk-flex-1 uk-text-nowrap h-lg-44 d-lg-none">
         Добавить в корзину
       </a>
-      <button class="headerWishlistBtn round-btn round-btn--brown">
+      <button class="headerWishlistBtn round-btn round-btn--brown d-lg-none">
         <svg>
           <use xlink:href="img/icons/icons.svg#heart"></use>
         </svg>
@@ -1798,7 +1741,7 @@
 </div>
         </div>
         <div class="swiper-slide">
-          <div class="productSmCard productCard">
+          <div class="productSmCard productSmCard--two productCard">
 
   <div class="swiper productCardSlider">
     <div class="swiper-wrapper">
@@ -1818,7 +1761,7 @@
     </div>
     <div class="swiper-pagination"></div>
   </div>
-  <div class="productCardContent p-20">
+  <div class="productCardContent p-20 p-lg-15">
     <a href="#" class="productCardTitle">Саморезы по дереву 60 мм</a>
 
     <div class="productCardPriceW border-t-none uk-padding-remove-top">
@@ -1828,15 +1771,15 @@
       <div class="productCardPriceOld">5 200 ₽/упак.</div>
     </div>
 
-    <div class="productCardAction uk-flex uk-flex-wrap gap-10">
-      <a href="#" class="round-btn round-btn--brown rounded-10 px-25">
-
+    <div class="productCardAction uk-flex uk-flex-wrap gap-10 gap-10-lg-5">
+      <a href="#" class="round-btn round-btn--brown rounded-10 px-25 round-btn-lg-rect gap-10">
+        <span class="fz-14 d-none-lg-block">Подробнее</span>
         <img class="w-16" src="img/icons/arrow-btn.svg" alt="icon">
       </a>
-      <a href="#" class="button button--brown rounded-10 px-20 uk-flex-1 uk-text-nowrap">
+      <a href="#" class="button button--brown rounded-10 px-20 uk-flex-1 uk-text-nowrap h-lg-44 d-lg-none">
         Добавить в корзину
       </a>
-      <button class="headerWishlistBtn round-btn round-btn--brown">
+      <button class="headerWishlistBtn round-btn round-btn--brown d-lg-none">
         <svg>
           <use xlink:href="img/icons/icons.svg#heart"></use>
         </svg>
@@ -1849,6 +1792,7 @@
         </div>
 
       </div>
+      <div class="swiper-pagination swiper-pagination-block"></div>
     </div>
 
   </div>
@@ -2008,7 +1952,7 @@
             Оставьте заявку, и наш специалист свяжется с вами в ближайшее время и ответит на все ваши вопросы
           </div>
         </div>
-        <div class="socials">
+        <div class="socials mb-lg-0 mt-lg-0">
           <ul>
             <li>
               <a href="#" target="_blank" rel="nofollow">
@@ -2053,7 +1997,8 @@
       </div>
 
       <img src="img/admin/order/order-cat-bg.png" alt="image" class="orderBBg orderBBg--cat">
-      <img src="img/admin/order/order-bg-right.png" alt="image" class="orderBImageRight">
+      <img src="img/admin/order/order-bg-right.png" alt="image" class="orderBImageRight orderBImageRight--lg">
+      <img src="img/admin/order/order-bg-right-sm.png" alt="image" class="orderBImageRight orderBImageRight--sm">
     </div>
   </div>
 </section>
@@ -2198,7 +2143,7 @@
 
   <div class="modalWrap">
 
-    <div class="uk-flex gap-100">
+    <div class="uk-flex gap-100 gap-xl-20 flex-xl-column">
       <div class="modalContent">
         <h2 class="modalTitle">
           Сотрудничество с дизайнерами

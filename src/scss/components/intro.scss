@@ -47,9 +47,10 @@
     justify-content: space-between;
     row-gap: 30px;
 
-    @media(max-width: 1400px){
+    @media(max-width: 1400px) {
       min-height: 500px;
     }
+
     @media(max-width: 991px) {
       min-height: unset;
       padding-left: 15px;
@@ -156,6 +157,10 @@
     width: 400px;
     flex-shrink: 0;
 
+    @media(max-width: 575px) {
+      width: 100%;
+    }
+
     &Title {
       margin-bottom: 25px;
       font-weight: 400;
@@ -168,6 +173,9 @@
     color: #fff;
     margin-bottom: 30px;
     max-width: 705px;
+    @media(max-width: 991px){
+      margin-bottom: 20px;
+    }
   }
 
   &Descr {
@@ -175,9 +183,16 @@
     color: #fff;
     font-weight: 300;
     max-width: 500px;
+    @media(max-width: 991px){
+      font-size: 14px;
+    }
 
     &--600 {
       max-width: 600px;
+
+      @media(max-width: 991px) {
+        max-width: 400px;
+      }
     }
   }
 }
@@ -278,6 +293,10 @@
     left: 0;
     top: 0;
     background: linear-gradient(270deg, rgba(255, 255, 255, 0) 40%, rgba(0, 0, 0, 1) 80%);
+
+    @media(max-width: 575px) {
+      background: linear-gradient(270deg, rgba(255, 255, 255, 0) 0%, rgba(0, 0, 0, 1) 80%);
+    }
   }
 
   .introDescr {
@@ -287,6 +306,9 @@
   .pageHead {
     margin-bottom: 25px;
     padding-top: 0;
+    @media(max-width: 991px){
+      margin-bottom: 10px;
+    }
 
     .aioseo-breadcrumbs {
       color: #ADADAD;
@@ -307,4 +329,16 @@
   background-repeat: no-repeat;
   background-size: cover;
   margin-top: 30px;
+
+  @media(max-width: 991px) {
+    margin-top: 15px;
+  }
+
+  @media(max-width: 767px) {
+    height: 500px;
+  }
+
+  @media(max-width: 575px) {
+    height: 60vw;
+  }
 }

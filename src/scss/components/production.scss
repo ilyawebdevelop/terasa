@@ -2,6 +2,13 @@
   &W {
     display: flex;
     column-gap: 80px;
+    @media(max-width: 1400px){
+      column-gap: 40px;
+    }
+    @media(max-width: 991px){
+      flex-direction: column;
+      row-gap: 25px;
+    }
   }
 }
 
@@ -27,6 +34,17 @@
     height: 530px;
     border-radius: 12px;
     width: 100%;
+    object-fit: cover;
+    @media(max-width: 991px){
+      border-radius: 10px;
+      height: 450px;
+    }
+    @media(max-width: 767px){
+      height: 350px;
+    }
+    @media(max-width: 575px){
+      height: 60vw;
+    }
   }
 
   .reviewsVideoItemPlay {
@@ -37,12 +55,17 @@
     right: 0;
     margin: auto;
     width: fit-content;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
   }
 }
 
 .prodDocSlider {
   width: 370px;
   flex-shrink: 0;
+  @media(max-width: 991px){
+    width: 100%;
+  }
 }
 
 .prodDocSlider {
@@ -64,6 +87,16 @@
       width: 100%;
       object-fit: cover;
       border-radius: 12px;
+      @media(max-width: 991px){
+        height: 500px;
+      }
+      @media(max-width: 767px){
+        height: 350px;
+      }
+      @media(max-width: 575px){
+        height: 65vw;
+        border-radius: 10px;
+      }
     }
   }
 
@@ -89,4 +122,8 @@
   font-size: 20px;
   color: #fff;
   margin-top: 30px;
+  @media(max-width: 991px){
+    margin-top: 15px;
+    font-size: 16px;
+  }
 }

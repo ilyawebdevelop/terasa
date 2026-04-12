@@ -33,6 +33,7 @@
     border-radius: 16px;
     overflow: hidden;
   }
+ 
 }
 
 .projects-map {
@@ -52,6 +53,12 @@
 
   @media(max-width: 991px) {
     display: none;
+    height: 300px;
+    width: 100%;
+  }
+  &.contacts-visible{
+   display: block; 
+   padding-left: 0;
   }
 }
 
